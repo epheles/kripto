@@ -1,772 +1,1282 @@
 {
- "adet": 109,
+ "adet": 182,
  "hatalar": [
-  "CoinDesk: HTTP Error 429: Too Many Requests",
-  "The Block: HTTP Error 429: Too Many Requests"
+  "CoinDesk: HTTP Error 429: Too Many Requests"
  ],
  "haberler": [
   {
-   "kaynak": "Cointelegraph",
-   "tarih": "2026-12-09T06:00+00:00",
-   "baslik": "Here’s what happened in crypto today",
-   "aciklama": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T21:36+00:00",
+   "baslik": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
+   "aciklama": "Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.",
+   "link": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-09T05:59+00:00",
-   "baslik": "Rupee drifts higher on flow support heading into Fed outcome - Reuters",
+   "tarih": "2026-12-09T21:34+00:00",
+   "baslik": "Fed raises rates by quarter percentage point, sees multiple hikes next year - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQng4UHphTzBiWHdxRlpUQ3dWdTZ3V2VHUW9peHJOUWZTUWZaU29JQ0d5NWJEQk5XS0VEY19pd1FjTUxmOURHdVowTmQxVGZXRklIb3RFejJZTVktR3liSVpSWlQ5M3lvWnlPWFdhQkpaSHdVWHVfVlRZUWVjelN5ZmJNWnNYdnJ3RHZiQ0pfTzFFcDJTZjRWOGZjQzJJMHRWUU1OVjNRcnlCUkRydm5Vd0FvQ1NSMGM?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T21:29+00:00",
+   "baslik": "Trump Accuses Fed of Trying to ‘Kill’ US Economy With Rate Hike - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeGVnanVuNWJGcWRvWUNiQ3loZDZOQjZDbFpHTnpPbWxHNWFmdW5pa09XNGcwUXZrVFdaeHFTQ2pFNUIzS0JwVGVOeDlUR2RzUDJqUjU1VDR5aERnYjg2eUJiOGtNUFhQTnJFRi1xNnVPM0ZsR211Q2tjRUs0N2N3QjBlZTNRYXRfcjFDS0x1aC1heVRfeWh1TkxjakFlUHBXR216TEh3NjYtYTRMbVZBV3hR?oc=5"
+  },
+  {
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T21:27+00:00",
+   "baslik": "Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security",
+   "aciklama": "Bitcoin Magazine Blockchain Association Leads 83 Crypto Organizations in Joint Commitment to Post-Quantum Security The Blockchain Association released a joint letter signed by 83 organizations, including crypto-adjacent organizations like Coinbase, Block and Stacks Labs, that pledges research and roadmaps but sets no d",
+   "link": "https://bitcoinmagazine.com/news/blockchain-association-leads-83-crypto"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T21:27+00:00",
+   "baslik": "Bond Investors Are Already Looking Ahead to a Fed Pivot - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSmZTOFhHa2pRYzc3OWJqVW45bWxyNEh5RW9PRUVSWjR0SWFQOTZlWklCLUk3UjBOckpHMGJFUVlFTGh5MzBqbV9DYVU0VmFEYWZCbGgtWi16a1NuVHpobjIta0N2dnczUThEbFpBOXZNeTR0bFFYR1BNbjRKSXZNblVfOGNyZ1otYlp4TnJOdlk4bDRBWFNfVFROYnNwWmZ1YUh1RmYzZ05TZkJYMUE?oc=5"
   },
   {
    "kaynak": "Cointelegraph",
-   "tarih": "2026-12-09T05:44+00:00",
-   "baslik": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
-   "aciklama": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
-   "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "tarih": "2026-12-09T21:19+00:00",
+   "baslik": "Cypherpunk moves to shore up share price with reverse stock split",
+   "aciklama": "The Zcash treasury and mining company’s shares have fallen 41% over the past month, nearing Nasdaq’s $1 minimum bid price requirement.",
+   "link": "https://cointelegraph.com/news/cypherpunk-shore-up-share-price-reverse-stock-split-nasdaq?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "kaynak": "Financial Times",
-   "tarih": "2026-12-09T05:08+00:00",
-   "baslik": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet - Financial Times",
+   "kaynak": "WSJ",
+   "tarih": "2026-12-09T21:05+00:00",
+   "baslik": "Exclusive | Elizabeth Warren’s Next Target: AI Companies - WSJ",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNHl6YWdnSFBGS0xSQVI2NndDZl9kbEZIVkxpbzZVQjdNMzltZlM0NE45SXg5Q1JjLXdIRmd0NUU1eFFNT2hjR1hOYUhRa19ZMFpkTjROY1I0dW1aM093T0NkT0VKczVZNHQxRDhKV3BVbW5WN2lfM0V0NXVxSlRlWldtNHo?oc=5"
-  },
-  {
-   "kaynak": "Financial Times",
-   "tarih": "2026-12-09T05:03+00:00",
-   "baslik": "China shock 2.0 is shaking global trade - Financial Times",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNalhwaV9sQURnazd6TnQ2N1lYLVlEMWlHeHFqNzBGZU9BNlcxSmo1YlZ6YWRoQzJkTUN0a2h5NjJLVzV0VlFNMkk4WWpCV0NZaDVpdVQwaW9hRlRlTW8yd096dlJBckYydDA0RWZzVWhRNTFMVU1WQTRGeFlIMGNuaHQySHY?oc=5"
-  },
-  {
-   "kaynak": "Financial Times",
-   "tarih": "2026-12-09T05:01+00:00",
-   "baslik": "Investors bet on higher interest rates into 2029 - Financial Times",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMTFiMkdMcVdiNFh1R0RLNzR3ZFpxMXFwVGVnT3FOd3d6d2QyNEh5d0duUFZhM2hnZXE3YTZvWGREOXZBdXBEa1NlbUw1T3pTN2hpdm1hM2ItUXRmTm1adEVKSUhNUjNRelEtSGZncjJsMDJiYWpXWU1ITWw4YjhHRkw3TEg?oc=5"
-  },
-  {
-   "kaynak": "Financial Times",
-   "tarih": "2026-12-09T05:01+00:00",
-   "baslik": "Young people’s financial desperation is being exploited - Financial Times",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcFRlSWM1bGhWbHlTWFlPbXE0eTVHT2ZweG1qenFtc3l3MG45WkcwWGV6Vm05dUl5Qm8ySFZKREUzUTdld2pKRW1SMkFRZDBKblYtcURya190YXlHMUtiVGJ3T1doemdtSF9YMzhORV9BWmVIWmY2UDlKR2lMaXR5VENYd2o?oc=5"
-  },
-  {
-   "kaynak": "Financial Times",
-   "tarih": "2026-12-09T04:51+00:00",
-   "baslik": "Trump aide Natalie Harp emailed Fed officials to demand rate cut - Financial Times",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0xCdTE5dVFhZS1DWVlwVFNNQ0gxOGJOT2Q2ZHB6eVM1WkZ3WEhZdUoxUnREd2ZkcUlrcnFaeW9ab3B4bWZPTWp6Yno5V3p5c3h4MDQ3OUN0Y0NCQ0xTaUpLVmtGY0VPNzZpLXd4TTk5SmNXYWFWdThuR0dIQ2d2cVNFclo?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-09T04:48+00:00",
-   "baslik": "IT leads Indian shares higher contrasting Asia slide; Fed decision eyed - Reuters",
+   "tarih": "2026-12-09T21:03+00:00",
+   "baslik": "Rivian starts limited rollout of Point to Point assisted driving tech - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONmJkNnpodVVWYUN0UmRvbDI3QWJvQ25fSjM4Y1JIYzFFeEN6RFVXQV9fa2MwYWhUWHpMMmR0c2NZN0pSZExMaVAwWGhLWXRXLVJ0TmNrQ29TaVE4Xy1uWnlHZF9sekUtRDRiWUdzekVLb3NPdWpNWEpiOWpDZlo5WXZZUW9FUmItQmktdDc5UEFsNWdrQzNnX1VrSGZtWVI1QUlZMkdyLVZtVEVOTHh3?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T21:02+00:00",
+   "baslik": "S&P 500 finishes about flat after Fed raises rates, flags more hikes - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T21:01+00:00",
+   "baslik": "Key Question for Fed Policy Meeting Is Will It Be a Dovish or Hawkish Hike? - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcnpuMUwzVkwxZGZVT3I5NHBockVPWm1QQTZlWWlFWEpuQnlKb093Z0pqUndUWVJCMXF6NlZEVWJKcWo3UHBJVDFSb0pPWmUtQXlnamoweEZpUm01eWIzMGpjUnd4MTRIOHZmRWYzcTRBZFRXNmx0N2V4dGlPdmcxR1huWmI3YnJHQm1tTEVodHdBTnBJTEl3ZVhQcFBHSzduODdxMzNmZzBBVEMtWVpLYzNFbEs2MFpzN2RpZUJJMVdBNXhFX0xN?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T20:54+00:00",
+   "baslik": "Lummis says US regulators could use stalled CLARITY Act as regulatory blueprint",
+   "aciklama": "Speaking at the Blockchain Association’s Policy Summit, the Wyoming senator said the bill could still guide federal rules on digital asset classification and disclosure.",
+   "link": "https://cointelegraph.com/news/lummis-us-sec-cftc-stalled-clarity-act-regulatory-blueprint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T20:50+00:00",
+   "baslik": "EXCLUSIVE: Greenland seeks NATO mission as US yet to give timeline for new bases - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZDVZd0ZxdjBjblQ0cXpycDV1d3RQcTcxbG12RVVYdTJXQklKZUE2aWxJYzZ2V25tcU41MTVqTjBxM1dTWlNPLWM5dWVZcmdUdzJpa2pFdzF6R2owdk1TS3A2N3Fya3VXTS1ITFFiN1ctYUExZk5HR2RhcmVqbnpLNGFROTkyNzZfaDBhMGFQd3RUazZ4UXJ5OHdyMjZTWnpFclVhT1lORXo3TXgwZ3NHa1liRkcweF9wVFVTMkRFZw?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T20:46+00:00",
+   "baslik": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+   "aciklama": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
+   "link": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
   },
   {
    "kaynak": "Financial Times",
-   "tarih": "2026-12-09T04:47+00:00",
-   "baslik": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13 - Financial Times",
+   "tarih": "2026-12-09T20:46+00:00",
+   "baslik": "US urges traders and shipowners to send more oil through Strait of Hormuz - Financial Times",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmF3bFd6UTJPdHVmRGpwRFBRUUU5NjJWcXFWUzJfTDVPYTVleWRZbHB4bVEwa2R2Ujl4bFUwcjRROG9TZmJyVzlZUll2LV9TbF9hY2R5M2ZiX2hYcDJaMm5JVmQwY1ZzY3J3Um9SV2NBdERzZXdYNUU3TGtpUmcydWVoMHo?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNczIwNnNpVDFuOXJOX3pBaFRfdHY4QWFBWVNybmx1am9BZFF1dmc4d1ZpSVR6U1dfTFNpMUtVbkZDODdRNXA1RzlvWk4wT19pUHhRS1hmNkpQZlRIWE9xQy1mdnBGTEtSQWwzR2RjcEtER2VNR2NRTk9mUDMza3d2eEpMbHk?oc=5"
   },
   {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T04:42+00:00",
-   "baslik": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap - Bloomberg.com",
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T20:36+00:00",
+   "baslik": "Jack Mallers: “Prove You Broke Cryptography or Shut Up”",
+   "aciklama": "▶ Bitcoin Magazine Jack Mallers: “Prove You Broke Cryptography or Shut Up” Bitcoin lost nearly a third of its value on quantum fears, and Strike CEO Jack Mallers says it's largely overblown. This post Jack Mallers: “Prove You Broke Cryptography or Shut Up” first appeared on Bitcoin Magazine and is written by Patrick Gr",
+   "link": "https://bitcoinmagazine.com/videos/jack-mallers-prove-you-broke-cryptography-or-shut-up"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T20:31+00:00",
+   "baslik": "Fed Raises Rates, Projects Two Additional Hikes in 2027 - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOem1mT0dlejFJQVFLM1BscFRQXzhPdm9aQ1d4eGU5Rng3RUhOUEVpS3JhRVBpOWprWVFqSGllWlVzNXUxR0VuWTJGMTBZcG50M1FDaHd1RnZkcXN1TExHVG1BWkRYdVJoY2NhOVFTbW80Q01BSk9EMXNHdVhzRWJzazNsd0JrMDIycVphQlc5NzNkTnhGbE9RU2dWQmNXdXE5SF9yRDhWQko?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T20:31+00:00",
+   "baslik": "Mexico’s Inflation Ticks Up Ahead of Expected Banxico Rate Hold - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWjc4MWd5bzhMRFZDQ0pueXVfNnQ0SWF0MVJwTVVGUW5iWi1NVFgwQktYdGt4TkRPOFJDUVhFYkFBZ29UTS1kSWh6NjdQeEw3UXd1QTE0SDJqMnRNNzM1LWlVdEQyeldaNF9WSjRIaHhQQVl2aGpJaTlKQ25QeTh0cTRrUWVzSFU2NXI3dy1rVkZvSTRFMnNBbG9wN09qRlMwS1MxdEZHd1pKZE51TE5hWDR0Z1A?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T20:26+00:00",
+   "baslik": "Short-End Treasuries Fall as Fed Hikes Rates, Signals More - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbV9aSDh5U3QxLXJ6ZjFPcl91Nkp6ZGZRUlEzV1FkcENRVUcyWEZEVHo0SUxCaHJqbFVadHBwVndhT3ZDelBYVHJod3F0OWZ0UXFrM3NEYUdNX0dLa1RzQS1OMlQtaU95X3EwLWxKSXFmSERFdHFwNlBIWWQxZG1uVnFmOXg5bW5NOGJYSDVmVTh0QTJrS2gya1R2Q1VEeXpZR28zak1pM2FmMTRl?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T20:25+00:00",
+   "baslik": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap - Bloomberg",
    "aciklama": "",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5"
   },
   {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T04:37+00:00",
-   "baslik": "Treasuries Gain Across the Curve as Traders Eye AI Trade Risks - Bloomberg.com",
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T20:23+00:00",
+   "baslik": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+   "aciklama": "The price of bitcoin slipped below $50,000 following the Fed's unanimous decision to raise rates by 25 basis points.",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T20:17+00:00",
+   "baslik": "Boeing says layoffs will not affect 737 MAX production - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN09yNE1lb19QMTNuSDJmOU5IOEtaOGFLOGlFd3dXZ2RIRl9lbG1PVUpWRnhQWDA4dlRsT3VwYlp6eEZaN1pCSVl3V0tIcW9OOTZqOGdrNTZVc3gwaDU4dzh5WUE4c3pnbngxd0VpdHpCWVdGMW5QeEd4ZjV5WF9iQUNoMkRobTNTV0ZKNkIzX3g4NkhWbVBWcUUyTlZpNV9fU0drbEhodTJTUS1wZGZvU0s5Yw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T20:12+00:00",
+   "baslik": "Warsh Says He Did Not Receive Emails From White House - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGRwcDNCWktxdmV5SG0xR0VPU0w4MTE4X21UWFRhcS1udEtrMzM1ZlFURVlvSkdmR2YxUldacXZkdTRKZnE5M21Ld0pEc3QxaW5uaVhxSUtsWHpHc0pwVXRQZjl0OGdmVlVtNHgwajctbW9GSFROZ3RlcGlHaFlXUUpSNldSOWh2a0hfdm9wZTNoR2ZxNXpabEVEWUt1bWFDOVhZT0FHcw?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T20:08+00:00",
+   "baslik": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DNHdVM2tLalJyZ0JjOVRSSWlmX3V5a3lxUUwtWmk1dUo1VmV5aVprNWVhZGtEV1dobnpzY0pBb1E1STB6WHpBWEJPWWdwcENIWkpXQVYwWHBNcWtteHVRYnFjcG9kbXVBZ2dtT0p3RktDZk9tVHdTa0J6WUE5RlHSAYQBQVVfeXFMTzBURDhiaVhyd2FrQ1MxakR0QnpwREpjbGhtVWZfeWZmY2o3bWk2SjdtZkJELVFLUG1QOHR2bm1QM3ZTc2RuQkhQOThCSWtXNHRfZzV0WU9uZ05yR0djMHIyXzdtR050TjF6Z0RDbVpzWDVEZWJWcFdUelFMZDVEY2hwZ2Qy?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T20:06+00:00",
+   "baslik": "The Fed comes out more hawkish — plus, we're making 2 price target hikes - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVmNHNHEtY3d5WGNqemJTLUsxb3ZWcUotVWc3a1I1T1p5VzhPV2dZaU5TakJDc0RfbHM0OWhRNFZWYl9ZZmk5eVlXQ0hDREZxN21aQjFTc1h3cVRtOE5NWUtpUl9Tbmh0c2ZJdWk2LTd5b2lLY2J0RUg5cnFqX004dC1JVklERzdpMzduS09MNno3V3lveERmYnZxamU1OGJEM3lENjNyX09WbFlrV0tjTENSSC1FNWQtcUE4?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T20:05+00:00",
+   "baslik": "Here is how the latest rate hike will impact your money - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORUYxVVk1SWJrVmpZTmlLT1JSSGFnQVpxOGlqNTQ2UEpyZFZ1S1V3TG12elVOR0hCQTFKTWJEWmFTTVRkQjh2S2JjSWdiVGFzaHVCX1AwdGgtdUd0WmJmQ243dFZjOXN5aEpSbzJsb0ZIY3RCRnJXODZySkI0N3R5ZEFyZUlRWXJJTFBPcHY0RVNCVm4zOTV0MjgtMzZ1R1NGUWtuamxUWnYtWHhH?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T19:50+00:00",
+   "baslik": "US FBI Director Patel traveled to Moscow and met Russian officials, Axios reports - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaERWQ0tJUXRLck1nUWtxekNwcGl0TF9LTHB5RzlaYlFZQlZmemNJbGNNRFFnYUU3UThQVW1nQkdkMEtSTjRWQVpNX2dlcHVlNjUzZjRDTHFyV0NTMUVLLXM2YktYRGowTGdPZWNQTEpaNHhEUWZVRVZ3bDRHSEhtVU9PeXh0LXhacTE4WGYwTERSeE1OUGhxYjc2TGpPbC1NV3JncnBjdnNNbzUySGYzRG8xSnpGZw?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T19:46+00:00",
+   "baslik": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+   "aciklama": "The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.",
+   "link": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T19:46+00:00",
+   "baslik": "Comcast’s Cavanagh Says Spinoff, Not Sale Is the Plan for NBC - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeGw2dW1zdEc1VDhfa0NmREQxNEQxUjJVdXJyS3FhSDhoWFhDMzZaMDNCeHdhNDdHc0FLRXEtTUEtc09hN2t0Sm56Z3VnN25ndW0yTFJ1REtvRTNlNi0ybDZSYXhyYzZjYzhJSVRhUEhRT2M5VU5VaW9YWHpKZFhwWWRheTBoSkNBdmdFVjhmcG53ODRsNmd0cjQya1ZqR3lIVmxfWk1ta1A3bm1sMkFZSA?oc=5"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T19:41+00:00",
+   "baslik": "CryptoQuant says bitcoin’s price outlook depends on progress toward quantum resistance",
+   "aciklama": "BTC's outlook will largely depend on how much progress its devs and users make in moving to quantum-resistant cryptography, CryptoQuant said.",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-cryptoquant-bitcoin-price-outlook-depends-progress-toward-quantum-resistance-452685"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T19:40+00:00",
+   "baslik": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’ - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWHlscTREaHlyMWpTenFubDVKZXcyOHhPWENVVG53SjZfMXhfYkx2clNiT3JjVGp0cUZxWk02YlVJenpMN3V4dzVpU1R6eGl6Y0JFMmdxdUt0OEg3c3hZT2NnbTk5U0Zqc3JsRGNHcHM1WF9TUDhvZU1WNE9OTU9DQXhYMGJHWlA3SVFwVnRJTWlFQ29uNktTVGNDZGhGNGx6TGFTMktEOVpJcXhHRml2SmVR?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T19:37+00:00",
+   "baslik": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUw1cUd3RUZuV2R4bjNNRmRFLVhfTmRiXzZQd3VXUWF0Q2NUS19ndE56ak1fbXp6QmNqZEpaaXdMWXRTeU1HU2Fla3hhdHJVaUlhTEU4RW5qeldRUFZjZE1mblNGRUtnVi1pRXVPX2ZJSV96WlVfdXpVUGxQRlM2T1FlRllBVVZwSS1PVXowOFBkd1N0TGJETk9nSkJDWVJJY1VXaERyMlZyMTc5dEwweEZ1RUdiZw?oc=5"
+  },
+  {
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T19:36+00:00",
+   "baslik": "Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027",
+   "aciklama": "Bitcoin Magazine Fed Raises Rates by 25 Basis Points, Most Officials Project Two or Three More Hikes in 2027 The Federal Reserve raised rates to 4.00% to 4.25% in a 12-0 vote, and the bitcoin price fell back under $50,000 minutes after the decision. This post Fed Raises Rates by 25 Basis Points, Most Officials Project ",
+   "link": "https://bitcoinmagazine.com/news/fed-raises-rates-by-25-basis-points"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T19:29+00:00",
+   "baslik": "VIEW Fed unanimously raises rates by a quarter-point - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYm1zeERaeTgxcy1oSkRKMVhxRGlVYlBiOFVJZUpuM2VzWWRreW9xZnc2VUpudnExUHpRV2lrd3cwNHUzZUdfaUdmai1qMkNSS2dDTDdTRkR5M0RfcUR1UGdnNDA1X05IVm1zWnVRYVhzSDdic2htVVlYSWlRaE9PdFVTdDVFWU9PVU5pVVl0Uk51bk5zXzg3ajNmaw?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T19:28+00:00",
+   "baslik": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+   "aciklama": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027.",
+   "link": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"
   },
   {
    "kaynak": "WSJ",
-   "tarih": "2026-12-09T04:31+00:00",
-   "baslik": "Cybersecurity Stocks Have Their Own Vulnerabilities - WSJ",
+   "tarih": "2026-12-09T19:28+00:00",
+   "baslik": "Dollar Rises on Fed Hike - WSJ",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0piX0pGcWtfa1VfM0xLbU14eXFndzR2bFcwM2JEaGpZOWswQzcxNDRPUGFkWnVzcW9uU2hPOFk2X2V2akYxQjdXTEp3dUpqaXpOTEQ5XzN3RjBfTERkdnlEVDZmMnhXVDJFYnNLRHJ2RGRkalN1cG1PSUdLaWdaaWZ3ZlVOOFBWZXoxTHdHQjFiTTY1R1pmNmV3UQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeks5RXRBbWNpbEZJd2Y1U0R4X3F3SHdYbmtGeEJGMG9IenQwTVRJdTJULVpuVUE1VWpiSjQwdHIwd011VWY4dXZaU19DX2JDOXlSSmU1cEFfTFdjVjNmajEwYnc1dDlfR0xtaXpsLTIwMGJFVmFfYzl1LUNEVlp3SGQ1UUcwT2FGdndQN1BueW53Zw?oc=5"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-09T04:29+00:00",
-   "baslik": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows - Reuters",
+   "tarih": "2026-12-09T19:28+00:00",
+   "baslik": "US dollar jumps after Fed delivers hawkish rate hike - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNanVtbV82bDVocnlGbC1NY0I1a1NKYS1TWGkzOWZpRU53SlVxemlOZ0VWdGl6bVJUcG5VVEVQU3J3WXRTTUo4LXBvY1lJbE85V1l1TWZ6dk84WllUTnBmZHVRRU52ajUxZlAycWFNNVhlTk1zcjRZRzNVaUZsd0psU0lvNDF5VmpsbmNWZ0VRb0loX01Ed1cza3U2VGEzcTZsRjgxRF9hWkJ6NXFWbWs0UHI0OHNuS1dUMWIzWER6MjlySWpxb3c?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T19:27+00:00",
+   "baslik": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+   "aciklama": "In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-09T04:06+00:00",
-   "baslik": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh - Reuters",
+   "tarih": "2026-12-09T19:21+00:00",
+   "baslik": "US existing home sales tumble to nearly 16-1/2-year low in November - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVmtmNGdOLW1ZRUZ6Zl9ibzU4ZF9hajZMQnl5bTF0NmNoZUh2c0hER2kyaVE5cGEyYlpHNDBYcnJSVnkzRE1oT2czbTMwM1lLd2dnaHF6TUxnNDk3RTdyXzNNODhCOWJFWjAzZVlLMTl4MlI1NXNaRURIQmdFVy1EbTRaaHoyb2x2X1d2TVY3dmdGSHQzTTFycFFTQ2NkdkRJWTgyRU1B?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T19:17+00:00",
+   "baslik": "Senate Group Opposes E15 Measure in Threat to Farm Bill - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM1ZKa2dsVWZJS1g0aUpfV1NpVlBQYUljX1hPbU9TWmY3RlFVeFlMNXNpN3lNd0htcHBlOHlzQ1lBRFB0VnZMV3p1Sm1zUkFfZWlBWXdGQTVZU2h5bkFxV1VaQTBzUFhSSTdGb1paZVN2T09CZXVfdTIxQ2xYNjVwWmNrdS1INEJ4LUhwWThBal9OMXRKQkMyUkFobUczY1pWbWlOY09ORzhlUQ?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T19:10+00:00",
+   "baslik": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
+   "aciklama": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target.",
+   "link": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T19:08+00:00",
+   "baslik": "Return of the 'black box'? Fed's next dot plot could be its last - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNVJ0Yjl0ZGJwZmdzTkQ0V0pLQ2dTZXpYdzJBWEN2S0xYSGF0V0NHWW9ES1I4N0ZCTk41NEQ4aE1wWldEcWVMMWxya3RaWWNPN2RKN0I5LTUwcDF0T1FORmtTSDJJbkM1UWpXbGozOWV1WkhYTDhrTzFJNkxmMWRTY0pyTUhSUUdrSjRub2xIdkt4aHlKX2RxeTFYZXZBVEE?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T19:07+00:00",
+   "baslik": "US plans space weapon test in 2027, Air Force chief says - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODJ1dDdnVHhBTHVzYldlV1I5TERpWlZLalJ1NVVSLXJFWWJ2eUVJR1B3WFViNzI2Q1duc0FmTVVEWGdHRkQtWWdtcUNqOHdlaUxuc1Z0eVRoTVRTcEFJZ2RuamRMRWwxRzZDNTJjV21FR3RyUUE4ei1pZkU2eFVYVlQ5UnRCRlNId1ZDbU5KbGVVYTU4dXZ4bUx1NDlIWmFjOW9MVTJZdDFBcTcwejZ2c3oxaHJMUQ?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T19:05+00:00",
+   "baslik": "Fed raises rates by 25 basis points, projects further hikes in 2027",
+   "aciklama": "The Federal Reserve raised interest rates as inflation remains above its 2% target, with crypto investors focused on the outlook for 2027.",
+   "link": "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T19:05+00:00",
+   "baslik": "Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey",
+   "aciklama": "▶ Bitcoin Magazine Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey Should Satoshi's coins be frozen? This post Why Satoshi’s Coins Should NEVER Be Frozen | David Bailey first appeared on Bitcoin Magazine and is written by Patrick Green .",
+   "link": "https://bitcoinmagazine.com/videos/why-satoshis-coins-should-never-be-frozen-david-bailey"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T19:05+00:00",
+   "baslik": "Fed policymakers see two more rate hikes in 2027, forecasts show - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRjlTN2lGRGw5TG9RVFJhX1VVbmN1NElUemx5U3NDUU05dFFvN1R4UlB0bmo3VWVoQkR5cExqQ3dud1JaM2t3d0dGXy1hVmxuSWVILVRXV2tYWFQtUzVTR21iemtRQU1fLWRQamt0dUw0RlpJaVk3bFZiV0l5aWhkY1BSejJyaVkzNjIzV20tbHJDYmx4Q3pmV29XZnJod1dIUHozWlBLbXY?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T19:04+00:00",
+   "baslik": "Supreme Court questions Trump’s 24-hour deportations to third countries - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRnViQ2pQVFNtSTZvNXBFTG8zRzJHTkNOc2c5dl9qVEtwemlYaFVpTXhmTm1KcEVPbXppdWlzUV9zNzJqdzNGdzU0RFJnSS1OTVpZMm40anloMzNubHR2S0ZrWTA2TGtzUWFaSXlhNmFSVTFuS2hWMzlHdmVaMmN4eWRhZGY?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T19:01+00:00",
+   "baslik": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUXR3QzNvNEJ1Sm1UT0kzYWhZYWcwUlAyMllnTXBneHhEWDNlNHFRUnFHa0JXMW5UclNGaDhLRmNZWHBUVDAtMG5YWWREcXZ1SUU1bHZUTVBIcEtUSDBoWUxheW50OEFOajk5VFQwZ1J5dF9wUmY3b25aQTdOWXU4M0hSUdIBiAFBVV95cUxNQnJkZ0I2YlZmMUk5c0pvWlROa2N3MTlNNE1pMWdNY2xPdUxseTQydVVoTF9FX2ZRaDRTVy1FN3dfdkdMYkRMRDZ0QVpXNlV5d3BwTnpQc3l5aTJBZHZXeGViQ1NLR0dTSkZHZ1FseFBMMnp2cWhQU3Z6WFBHckhEQ1JTWUxyM2pw?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T19:00+00:00",
+   "baslik": "Key Takeaways From Fed Decision to Raise Interest Rates - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOHVRTDJoN1N3VjI0OTVsRjBGX1BEVHBOaFg1NHN5cWx2TkJmd0wxNWRudENqeW9OLWlSTHlCN0lweGs5RnBpS3NPS2NQZVBrRzRlV2I5YlZKSFdEQ2toQko0Q1Y4TkY4Tm9ZbmdTSks0ZWFWQkF5cUdMcW5tN3ZoakxYY0FFRlo3VUc0LVhyQmtGTlRBaDF3UzB0dEVUSF83ai1JTFBha1VSUQ?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T18:58+00:00",
+   "baslik": "Wells Fargo CEO says US consumers remain strong, sees pickup in lower-income spending - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVnZ3czMxRnlMR0NGd0Z2Q3JNaWx1MGc2TERrREQ0Z3dyN0djS2xoQzdkNkRhaHJzdUNqbXpTcUpsU0o0NU13OUkzYWRTa0pHSTdEUWN0VVg0b3RRS3hELWpnY2hKUkJwdE5HTHd5cDgwcGU1Rmwzb0d0WENiWGJGSEhDcXdKbkxpVFVYNWQ2SU5PT2pHajVBaExMcWY3YWVBbnF5TFlUdmx5VVRrdVlMWlVzRGNqRGYycEppOGgwdmtRdnM?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T18:50+00:00",
+   "baslik": "Lagarde calls digital euro ‘much better’ than stablecoins as EU talks advance",
+   "aciklama": "The ECB president said a digital euro would strengthen Europe’s financial sovereignty as lawmakers seek to resolve outstanding regulatory issues.",
+   "link": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T18:48+00:00",
+   "baslik": "JPMorgan sees growing sense of urgency in M&A activity, CFO says - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPY0J0OWRhQ2F1R3IwNkNuYUZrTTFRTXlCU2JNN0xtaG9KbnlrSUJ4TGJJZjk4SHltc0pyWW9lY3doSnY0c3VRdzZfOV8wZGZYemh2ei1kaGZnbTRhUEtUaUhHMkVBRmhiamhWcm9USlVnamtmRlhIeTdvRFpkNUtTRUdWRjI1VzdyWlZQQWVpQzJ4dzVDdldBU0MyRmRxemJrcFJzcnBKY3UwSF9HUWc?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T18:46+00:00",
+   "baslik": "Oil falls on larger-than-expected build in US crude stockpiles - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T18:43+00:00",
+   "baslik": "SEC staff gives Fiat Chain Foundation no-action relief for ‘use it or lose it’ token",
+   "aciklama": "On Wednesday, the SEC said it would not recommend charges to the Commission regarding that token, called the Work and Influence token, or WIT.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-sec-staff-gives-fiat-chain-foundation-no-action-relief-for-use-it-or-lose-it-token-452681"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T18:38+00:00",
+   "baslik": "Boeing says layoffs will not impact 737 MAX production - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOOW5rdERNY3pscDdydkhyYWg1V0haLTBEaFJydTNqdjhPZ3FqVng2MjZfbjQzYnA1UjAwcTBzbDFYVi04UjJGRXBES293dGg0MUtYSS04aVg2UW1CMDFob0tnWW5FdFVmNXgyejNHM0N3MmdxbUxzdnVSUlQtLWVhVEhZcW02RlRMcTk4YUs1VHYyWXZFcnlsWC1wNzhBWV90UUJqa1pVM0JBeEw0TnRTLTcwaDlUZzVuZFNJM3AtOXNOdw?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T18:35+00:00",
+   "baslik": "Apollo CEO warns of some risks to AI ecosystem if Nvidia steps back - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmwtZHhzQWlyejRhd0R5ZVo0QnpUcG5CTEtMZ3BQTkg2MzB3eU9CSUpLdVU1Vk45aVNUN2ZLYTJUVWdCU2tNOVdNRUN6NUExaG9oeFFSbHdYd3NTNmNJaDhvRXRyaFpVSmRYeXR1Z0VILW5CVWczTjg1WEhMbktvMUZWSEI0UWpUc2xnWEtGZVJna1JfVkp2NDNYTHNzVWk1N1FJTGFGd0FCM0dVQjZtR21FRzk5QQ?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T18:34+00:00",
+   "baslik": "Apollo’s Rowan Sees Collapse of a ‘Whole Wave’ of Insurers - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMnRyUXlTZ0VBNXdjUnZycFJ5NThmYVdRck82MUlDeVd5MkhIMmROOWk1Z0JQamRmUVROdUl1VnFHVDBQNUdyZkhzcUNCUlVsT3BZNWE0d2RnNUp6NEZ1c1cwbjVDQ1VGb05ON2F1UGNfSFVEaHFIcWU2RDU5VndDaEZvR3AzTDJoVHVfNFlJWklDZzlVLU5HQjBaMGR6N0F5ZlM5LV9YZHV6a3k3MS1iVw?oc=5"
+  },
+  {
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T18:30+00:00",
+   "baslik": "French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use",
+   "aciklama": "Bitcoin Magazine French Lawmakers Propose 5-Year Prison Terms for Privacy Coin and Mixer Use A bill filed Tuesday by communist deputy Nicolas Sansu and 25 others would punish transactions using privacy coins or mixers with up to five years in prison. This post French Lawmakers Propose 5-Year Prison Terms for Privacy Co",
+   "link": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T18:23+00:00",
+   "baslik": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DQS1RVzJpNkJNdU9Pa2ZZQ3BaZDBMeEJhZ0JXbTFuSzVxbjFCczIwM2lpOFByY3pwbTVacjhHdkMzWkM3VU9sRHVKbVpvbVpraUw0bzhZVEwtX2V6XzhMUVpRYVExZ2NORVdnc0Nyd1gxNHVqeDQ1Qmk4RUXSAYIBQVVfeXFMTmY0MUg2cHZtLUx0cFVGT0F2MnFyR2ZGcFQ4RFYzQ1FaeThoNHZIUG1NNS04bUxSTlI2a250SklkakZOcExvam1pX0VJVmE1Q1FoWW53YUQ2RE85LVNwR1A2TDdYM19kQUZvRktOR25IWHB4RVhmaFpOa3BkX3djYzFqQQ?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T18:22+00:00",
+   "baslik": "An alarming watershed in Germany - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1lFNDV3RmQtTDRPOWRjY21Dd2tjaFVDQ3BQMVJzUFNfOFdzY0htMUg1U0RaWnhHMTNTaGR6R19RVnhDN3FyaWJPNlp5Y1RYSDJmaUU1U2RGMlpqamF2MURaVE5lZmV6ejBVZmp5dTJlU25xc0RyZzloZk1fUlE2SEliR3k?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T18:21+00:00",
+   "baslik": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+   "aciklama": "The US legislation would restrict insider trading by military and intelligence personnel, extend the CBDC ban to 2031 and set quantum security deadlines.",
+   "link": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T18:16+00:00",
+   "baslik": "How Trump Is Again Trying to Sway Fed Rate Decisions - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZDlaN0FaR3BmMHhuYlF1MjZqTE1TZUs1amtVMlpFLUl2Y1lUNW5ScFhVbERNZUVIenQ3ZC1JMU1KaU9NMlRYWjduN2tDSW5GcDNRR1hZRzI5bndvZU9IdUJkTHhFRWhOLWpselRmdzVWdEZDZmdWcEFJdEVTdnNKVHZIV19sbExNX1dxWF9UNXVTd2VEM3JrNzM3QjhJemFwWFpTMUR4SEdISW1odHc?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T18:15+00:00",
+   "baslik": "AI Agents Now Drive Nearly 80% of Token Usage on OpenRouter",
+   "aciklama": "AI agents are consuming far more tokens than conventional users on OpenRouter, but their share of spending is considerably smaller, as developers find cheaper ways to run increasingly complex tasks.",
+   "link": "https://decrypt.co/384910/ai-agents-now-drive-nearly-80-token-usage-openrouter"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T18:12+00:00",
+   "baslik": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXVqZkRSb01WMUtfSDRlVHlpeHp2WkQybEtXSkZfTXJPRnZUdU13b1VlTGNUV0IxSDlDTVBqNVMteXVNYmRjVzZod0FlUUVMSzRLRU14TDJOWVVEY0pxdjQwOUNUN1FsQ2VpWHRzQWxXNUR0ekV5YjdvRHd1RmNQaUN3R2p4eXBwMzN1eTd0c1hjZmVJT2xrb2p0aFRuY215QjRqd09ZWlVacmUxV1l5ZkZfR1pYdHZrRk1CSmQ0cm5HOU51cDY5c05qVVdRbksz?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T18:10+00:00",
+   "baslik": "Citadel Securities Warns Fading ‘Jevons Paradox’ in AI Boom - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcU1VMjMwNW4yNm93d3Eyd0JqRnVDa0VtbTF3T0ZKd2ZSbV9FU0o4RGhlOFRfeVpFTXBJSnhDdUd4dEpkM1p3M2R6UjlRWEtUWDNsdlZSZ1ZyS3UxTXZ0WGFfM3NBbDVYQkktdW42bnRKRzJVXzNBekcyOExQeTJWQ2FPaW1uREl3T0FqMlJBbjVKRF8yekFHUWJjTVdWZ2M1amN5clYyUDIxQUpa?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T17:58+00:00",
+   "baslik": "Canada Bonds Surge as Macklem Adopts a Neutral Rate Stance - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLXMwNTNUajZiNHVMSFdjenY1cGJLcHhHa01vREVZWFM1S3F6dk42QzdYVUR6OXQ2TDd0MW9VdW9EcWVyd1hiNllxbGRkRXFtN0FHMHFxSk5kU29lMGpMWUFyQ3JETUtPX3BQTU5uS2swRV9yelpyUF9aQlNpMVNGaUM2QmxRaE03aGg3aHpxSFNDa0JfX25mcHhBQVF5MFQtNzBBaVFCQ213SzN4R0E?oc=5"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T17:53+00:00",
+   "baslik": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
+   "aciklama": "Binance said no user funds were affected and that it fixed the vulnerability immediately.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T17:50+00:00",
+   "baslik": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T17:46+00:00",
+   "baslik": "OCC’s Gould says agency is ‘restoring’ credibility as Democratic oversight looms",
+   "aciklama": "Since 2025, the OCC has received 56 de novo charter applications, and has approved 28 of those, while just denying two.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-occs-gould-says-agency-is-restoring-credibility-as-democratic-oversight-looms-452669"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T17:46+00:00",
+   "baslik": "FTSE 100 closes at record high as Melrose soars on bid interest - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQnVSWXRDQmxQUlVLUmxPd0UtUjk3NWxwck5GNlJyN25vQ1hBNThfR1dMSUdXUWtDdnhrV3d1ckgwSHl3eTk5UjhRYlNkUDBjWk5BUTJDTDVVQWhNZkdqZDEzemQza0ZRdXg0NVNKckdhUXlfTm1mUnlyRzBsOGdCbnExdnctcmg3V3VkeGlOa3FoYkVBYnhEb2ZoR3BnRUpMdHlLbXVRaUhhZWdyRFVWbXVodENKQQ?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T17:39+00:00",
+   "baslik": "Apollo chief warns Nvidia turmoil could undermine AI investment boom - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2tnVkpHS2RYSTBSWWluNDRMaTQ5MFFoWTAtRlNoTW9SMWJrTC14Sl92Wm1lRU5SaVFiaWVVN203TFMwa0FrVDktdmR0eW5hOVhzUVh1Y2RTRmNXUEdxdVdyQ0lWUW11TGVROGk0MEVaN2E4Q05OZFE4QjVTeVZuV1pYUnM?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T17:38+00:00",
+   "baslik": "GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0ctREZqVk1rSVhlQ3pJMGpLVVJkLWZxcWl0ZkJMZkdQNEd1Vi05WkNBWGVydFVsRFFwWWo1VkNtRWd6NGphY0VfWkltOWZFMmd0b2VYblBKdC1xYk9WRkt5SWwtZGp6b1JYTzNKSWZKUFY2bG4weEJsWWMwaHdhWmh3RlBJZkt3SGdVQmNiSVE3SmVfMi15NUtvckpiak51dWZsTTF3VDZNQmxUWWNsdXRCb0o2NGRJM1hjRHhXd1pKRVIyZktsZUFZeENZOWlxNkJ3?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T17:37+00:00",
+   "baslik": "Bank of Canada hikes rates, says it is well placed to manage risks - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOemduaVV3d2FJMkhCSHVRWEh6ZjNuX2NJTUlIR09lRG00ZzVvVHp1RDBMSWswMmYxdFB6V3lfTVZ2OVRwaWhKVjRPXzdiODFTR3JBUlI5Tm0tVEgtbUZMenNad0JpUGJua0tkUkhjNEtfM2tmcDB0c29iZE9BQXpUS09xeURUU3BPUkI0QzNLUFYtbU1QeUZQQ1UxeDhvekplQW1wb2hUcHg5Zw?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T17:26+00:00",
+   "baslik": "Stocks near flat, US yields ease ahead of Fed - Reuters",
    "aciklama": "",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5"
   },
   {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T03:58+00:00",
-   "baslik": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenQyV2VXYnFzNFo3d1owNnlIYy15SEVsVlBHN2hRS2E2MVNRSnFSYk9WM2FMODNibk40WEJQTmpRdDIyckk1enRNVjQzaFlGcTF1TnRVRUhqRlJJVXNuZnRmeWEtNkEwQjBoUmozTDBZdXBIc21hTWtjTVVKU0JuaXZkMldoVUxrUmJfNGdBaFZHdUpLUkN0RzFvU29TR2FLc1JHcVBRMEpuWWlicDVaWQ?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T03:53+00:00",
-   "baslik": "Trump administration unlawfully ended Venezuelans' deportation protections, US court rules - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc1FjSHA3eUE4VWFSUHRDcEhKVXBtY1lNT2Y2RGxtaFBSOXBQVXlmTEdUTE85d2dGRFgxLTltMk8zR1R0b0dhbDN5WnhTUVRzQlVWNkVFVXJtbGk1bHVFd05mVU5UQ1hXTDY5aDd6SkZoam42bkRlSXdzOVhtNVk1ZjQ3MW9Eb3N1U2liM3RwYU9tMzZCd09YMmFMWU1fTC1qTGRGa0ctQ0FlcGt5VmQxRFo3T0Q2RXpzVks5QmRJSlRVZ29Oa0VuTA?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T03:49+00:00",
-   "baslik": "Markets - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pNktuQlgwVHhZeDU2dy1rU1VSOVhXNzlOZlJlbmxhTHJISGc4bW44c3p5elhUaG1iRnlMTFE1VXgtRmtGM0JlTA?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T03:24+00:00",
-   "baslik": "Private Lenders Push Neocloud to Drop Chinese Client Xiaohongshu - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmVRWFNyV01QYjRBYmNTOHRVMU9iMXpuc01zSFQ5Vlp1SERsd3NtdXFlSy0xNW5hbTdsdjYyUy1BRkJMR3psc3pSUjloS0NtdTZQUTZYOTRqV1NaRHNoOHY5aFFHejM4eGlOQWxzYl9jZ2stTW1leUN3cW9Cd0NNaURaLVZpQjRrX3B6SzVCNzhhbTdmQkM2UnhUMC1UcGtraEVqR2FCUDNod05ycTlUUzNwSjVsQQ?oc=5"
-  },
-  {
-   "kaynak": "Cointelegraph",
-   "tarih": "2026-12-09T03:20+00:00",
-   "baslik": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-   "aciklama": "Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million.",
-   "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T03:13+00:00",
-   "baslik": "Trump aide emails Fed board members seeking rate cuts, CNBC reports - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaGtLbmtVNTViU3VmT0NjSzdCMG52X3h1OUE1NndXNC1iMkNwbXdjTy1FU052NlY1eGhtOHI2a1EtMmJyTTRPUktaeTBQTWdSNFNEN05XQmpWb1l3RWVqRVI5akUzcVdyVWRrZW9faGxpbUlfV05sdjhTTjVaU1FCMGRoLWZRVnFsdVI2dGswV05peUJwWmM5YTFxcUFsTV94eWNxakJ1ekI1Qmt3OXJUeg?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T02:54+00:00",
-   "baslik": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaDE2cTNPTm1jTG02aWpzajRwZHlyRExTaTI0aE0ySUV5MkExcjFNRGlaSGlMWGNzcTlSbWpHZVZXYWFTekg1SnZ4QTFEUlRORlBpWk9JRjQxVzRZTk1weFFFeTFGU2VicmhMekJWaUhWeVVxUEtNWE9DaTdjSHk1c3pPVExMZ1A4U0V3Q0twWTdsOEEzU2tKc2thRm1acy1XUGFDQWhwWlR0bVpYa3hDT2xacw?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T02:50+00:00",
-   "baslik": "AI Demand to Drive Double-Digit Asia Bond Sale Growth, Banks Say - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ3podkNNRnozNDBRcngwWUVXSHdSWE1GV2h3Y29OZjJ4UWRqc3hDVkg4TXJoRkJKYkdpLVI2MEFCZ2l5dVpXN3gzUXFycFcydHl5d0xGNVpmWkptVWd4ZUhMdEZkUE1hMGI1S0hISEhIMEg5NHp1b2VNQ1l0N09pMkFsNUFidGFvVDY1OFB2al9IdjVSVEpab1ZhaDIzMHJnZE14cUN2REFhckY2ZGgzOE1lVmI?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T02:44+00:00",
-   "baslik": "ByteDance Reshuffles Leadership to Quicken AI Development - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLWFUaGRVVGs0VE9yR2NqUzEtV19sdF85X3FDcHFRZjFhclJoUmVfXzFqbWRBekp2Vzlha2Q2ZE52RkRSUTh5LVRMMnl5dldDYTlrOUdtZWgyc3dpZXpIcGJKNmF2ajU0bW1EVW90d3VSaV9NajRCZ3hjWm1LUllkR1h4TlJ0R3N0bWJuZ19KTV9SN1RCcFNrUFpRZDdlZUlBdFAyM0FPTU1YNHFP?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T02:35+00:00",
-   "baslik": "Copper Rises as Market Eyes Demand Signals From Fed Meeting - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVVGNXJ5ajZTU2tRLXNHczJCUGpTVW5mazVtYUxETFluTk01N2x1Q0JIVFhISlp6ak8wRFRiN1M3TGtuRjdUczhvWjZfaGdBTUFHRDVGVmFCMDdaMFBvN0xZQTBHZ2JEeHFHYVdpZXdNOTdpcGIyUk8wSFp3LWhneWV1SkxnWk00dFNTYndINUdHLWNKWE1GYV9aUTdEU3VuUzB3UW9xaHlWdEtZWE5B?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T02:35+00:00",
-   "baslik": "India Share Placements Top $10 Billion Amid Corporate Fundraising Rush - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUGpGUlRScFBZSzJXX0huTE40YTgyUmUwWGN3Z1hGbmlUYkJMZWtNdjBFQ3l6ZUVPYUxBbkZrcHhNYXBLWVZuNTV0em1pa2xjTy1PREVqX1BaZVVGczdlX3hoRUxlbUtjUk4wTlhKVV9RX2Z2VFZMQUltYWN3QW1lbDN1elJMS0ZvS3pTOUtiWWRiRThfenpieXRUX1E5M1JvNGNaa2trQW9lM3pjYzZrZjRuU24xX3pHTURjU1lYV0Y?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T02:22+00:00",
-   "baslik": "Money - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jbzF6UmVmQjdrRHBLZ2RlYjVfQzU2NG1QSnU5Nm1VQ1ZQb3lwOUVqWjQ5cndFZGhMMDR1RjVwdXp1X016MWlvV2NEbnRCNEtReEdVT3gwNFZlak90akVZ?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T02:00+00:00",
-   "baslik": "Container Shipping Windfall Year Set to Give Way to Vessel Glut - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRk5DdEJLZmdQUmFiSVRJNVc4R1pPVG9CdktoWE9wNE5TTk4tVzdpbzYxMF9qVHh0SW9mVVY0eER3N01vQUo4bHlGSG05MGtlZDMzTWZycl9DajFnbV9MX29wWjNMVGVQTmVlSTQyS3J3VEdka0Y0dkpabUttSzlyN2pqb0JpNGFzR0RvWkI5STVfcEZOMW1weVZjVHdkemxtM0sxTDdyZ25JajNkekhTaEtEUms?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T01:59+00:00",
-   "baslik": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUE9wS19OTDQwQV8yUWJVXzlqdzBHdF85QjE0MGJQZDlJeFd2MVFKS0gtR25IeFJLVU14TlBYNFhKTHEwTFU1X09LMnozN2RQTlhDUFhTTGpXalZNZm5iamVmOWl1MjdoQzk5V3dkaG9FLWhac0lTZkdzSHNMUHRwX3l4N0RycTk3UmQ1V1NST3BLdk5mN2JiVkRaX1M5WlktRXRnVzBaSnJ3eFZQc1FGajZtdHk?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T01:47+00:00",
-   "baslik": "Gold subdued as US Fed rate decision looms - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T01:43+00:00",
-   "baslik": "South Korean trade minister says US chip investment decisions should be left to firms - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOREJjbUdwZTFGRnU5OEozSC0wcFB1NmFQUW9YTDlqVTZPTWdfSXlSSi03S0kzdWFMdGY4T0RLZTU0RzJYZy1ENFYxQU9EN0NwM2xhSXdpb3FjVDdYaUIwSVdZY1VQTDRLOU1LQnRYWEZwdGxnVFpNcXdUQmpTNjRtNkxBbFV0bGxSWWROTXBZVmdfdVdMT3pxTVZZZXJCY1M4LVBhd3ZsLXhKWGItX0tydDAwSDgtYWs5WVJUQ3JfMGxtak1BNGRLcTRlNA?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T01:35+00:00",
-   "baslik": "Crypto Casino Stake Winds Down US Operations Amid Scrutiny - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONFp1WnNCdkRnc0k1clF1dXh0ZEZrbnAyQm9ZYlZ3OVdZb05jYjdGZDhwTWp1eVFjOGVONVNlZlVWVXFnTjBuTEc1a2xOanJnVHNPMzhBNV9yZUxqOXY2WlBxaXJSdnlOSDVJNE93RnZDOXZ6OXpORkNwZDFxcVBoamJPc19WT0xtdUJNQW9SRUt6S3FCYnFxQmE3WDBxTEZ2a2o5eDh4WXBRVkNGWGc?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T01:35+00:00",
-   "baslik": "SK Hynix to Keep China Plant as It Reviews Packaging Operations - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORUFDV0NTcnJMQVRSUm1IQmtoOFo4M19MUjBlV2Fxdi1uakF3X0h4Zk9GMUNtX25Hdks1WHVLWnMzYVhUdVk0X1pKVzBWRExwM0IwZVc5M1UyNVRfbVlNSDVaMWpYbk5LQ3hRcW1yZWRqYVFDc1lXRzV6YWhOSWdxZnBVeVFLTWVLTmZqMWdfUm51d0dLZHpyRlB5SzllcjNWYzREaS00cTEtSEVxa2liUVJfUGg?oc=5"
-  },
-  {
-   "kaynak": "Cointelegraph",
-   "tarih": "2026-12-09T01:27+00:00",
-   "baslik": "Anthropic restricts frontier AI models from code-breaking research",
-   "aciklama": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
-   "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T01:24+00:00",
-   "baslik": "MercadoLibre says Brazil digital tax bill could force review of 2027 investment, hiring plans - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWHVNREJGSV9VRllvQnRCQm5MT1FieE5ySE1uY0NwazNKVTVvR3kxQ2pBMkoxWXZwaUlhR0tNR2lnMEY1QXBzQWxlUFlROFMwanlGbndKd0Rib3BCclRDcllQVlFsdG9hWlJKNHZsdjllUFhoa003RXhDQ0E2NjBmTTY3MW03aWFpeE1hN1dmcmJiUVFweU9XWTRKTHpSSWdyNTVXN25rREJjRTIxVG9JZFZCUmFiVS1fSmRXOTNKbl9qNUJLWXVPa2Zn?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T01:05+00:00",
-   "baslik": "Global debt hits record $372 trillion as AI, sovereigns compete for cash - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T00:43+00:00",
-   "baslik": "Daily Nvidia Revelations Expose Huang’s Deep Failure - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdHhhdzh1ck9ZWTZhdTlKenkxZWZ5WnVJcjhuekZTeU5jcTdEN2o2TVNBYUduVHdHNjhaRU9GVlJUTGx0eEM2N1I3aFBVcU9Sbk4tZ05sVTVhZU42cmdwc21nd3I3RW4xYi1nSHFNYkllYWZ4YW9FcThlcWZFcUdXSF9LUjNVRUxLMExSQTVEYjVWeGZ3MmVPSTRkalNtNGptNnV0V2wtQm5Hdw?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T00:43+00:00",
-   "baslik": "Gorilla Seeks $1.7 Billion Loan for Nvidia-Backed India AI Hub - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRmVCeFZ4cC1SNzF5VmdQdTg2QVFtTWI4bDlhb1FGSzF4V2QwWEROWFJhTl9OaXMxVXZ3NHp1UU5hUFFnWHByUXM4cWttVnJ3V3F4Yl96elVZbFg3TVNVRm1nU2t4cll6WDZnS2VIcF9pczFadUhTdDZIOWpmWHA3Rlg4WkJGZ2tocGFGd0Q1YVB4S0xuakZvX2hXSUhvVFZiSm9zdWpLbTN3cDR6dUNWazBR?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T00:30+00:00",
-   "baslik": "Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T00:17+00:00",
-   "baslik": "EXCLUSIVE: India seeks Canada investment pledge in return for market access in trade deal, envoy says - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQXBvMGtEQ2RjR2RCYnhWcnhvZE5UbnphRHpUd3EwNGpMYkI0S3pGaTZwaUVqTUdycXFJa3ZoNUQ5TkNCUVE0TEVxWFoxTEdPZ3BPcW85Ykx3VFNKeEs3SEZSUFhSQV9ZT2t1c21wM2RfRDU4RmFIaFp4dDN1eVgtbkFIQlUwbGE2dE5sNlZYYWFmT29QS1lONHpPNlFrYXloR3pTNVB0VXVkSzVCRmpSbW5tZVVYMlhSNFNYSVFOc0wyaFpBbnc?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-09T00:15+00:00",
-   "baslik": "Anthropic to stop users from developing new or improved code-breaking methods - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5"
-  },
-  {
    "kaynak": "WSJ",
-   "tarih": "2026-12-09T00:04+00:00",
-   "baslik": "Bitcoin Drops on NSA Encryption Warning - WSJ",
+   "tarih": "2026-12-09T17:25+00:00",
+   "baslik": "Energy & Utilities Roundup: Market Talk - WSJ",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T00:02+00:00",
-   "baslik": "The US Debate on Raising Tax Rates is Just Getting Started - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWkpvTHFBVFVwSVR6c29UMm1VeXFRYTg4aHNoRjZlbmtyQmVQWGpCb2FfNHdZbVc1OWlNSmFaX2p6bVA5YUJpVjJVNmx3bk51RFZzRXNqNE5STG5PNGJnQ2xCLXd2b1h1XzNZanUtMUwwRGc3UzZwUTFKVF9RSGVkUEh4dG93UzJpY0JzdUk1M0diTTE4T2V4NVZQV2hDSk14SzE3WlhTRmVTcjNkV0g5VTl3?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-09T00:00+00:00",
-   "baslik": "Japan Rewrites Its Playbook for Defending the Yen From Bears - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZlBTenFlWXk2ZmtRV3NRRVVHT2FIQVp6VzdGVy1udUQ5YUJEQndHUmd1RVBfUTFRVExBelRTYVRpUVFJblpEMVBNNEg5RjVhblB2b0RLSW1DOS1IcHI4eFVJY2o4ZHFpV1J4M2UxTkhWOF9fdDJtcWk5T2pLT1hoUGFDLTZnVTA3Z1NFZkVmdTZjcGRmUlB0RHVyaFAwdWRLeEtQUUVaRi0yMVZUUlRVUw?oc=5"
-  },
-  {
-   "kaynak": "CNBC",
-   "tarih": "2026-12-08T23:51+00:00",
-   "baslik": "Jim Cramer says higher interest rates won’t fix America’s inflation problem. Here’s why - CNBC",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS2VDVE1fNXBvYVRhRndMcFJacjlaSjNjZGhXd2hoQmRkemNKNGhDdWJEaDAyNkVtekJzVHVJY2EzRTNRV2h4dl9JZmlyUUkzSVk2U09YbkpOanIyTnVIeTRYTFRJdHBPMEhRSWhqVkhJVlZqeG9YVlQyNWI0b2dudC1xWmk1Z0o5YTFOa0lfbk0tckFvT1g1SmFJaWdoUVIxU1UxS002MW00UdIBrwFBVV95cUxQbUtYelhGT29LRTlQQUJ3ZEw2Z2xvVW1BbldxOUFUalRZWDJJZnNBdDJ6QVlBVjFoSzIwSFFOQlp5eVZhQ0FWUUc3Zks2WE4xWm5FRnJvME95dVlNS1huVUZUVDRYOFp3dEVfU2ttc1l6SGl2REs4dnZ1MmNIb1hrcHJyV3E1bnpHTGJtZ0VvWmlJeTU0Vi1veFVKVlFlYnlyd3VWYXo1MV9ZT1dQeFdr?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T23:46+00:00",
-   "baslik": "Former OpenAI COO Lightcap in Talks for $1.3 Billion Value for New Startup - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQl9UMjg3a09PR1lybEFYSjJCVE5UTFFPOW5mMDBQdVRDMnQwTlpWQzc5cVhBazgxLUNMOHhBZEFEYWRUYjJENlNmOGd1N05iOVJXUFYxbHRQbW5aRm5YOW5sNlZYRUhCY1JPdnRiRkc2NnNKY1pLa3FEZWVnY1kyS2xDd3hGZFJCU0Z6YlVEMUp6aGV6d0YzSmo3X19jcFNVV2JNSmQzMDdXX3k2RnFKc3JDSjZ2YW01c0N1b1JKWFJLUQ?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T23:41+00:00",
-   "baslik": "New Lululemon boss cuts footwear, braces for underwhelming holiday sales - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTmpwME5zYWVpR1ZqZkJ3YnExd2pJdXNULUJsNjYyUFZJVk90Z1hDR3VCeFVZdkUtT0tzcGs4VWJIREZ0QzFrdUh4Tms5X1ZZRHNYOUJsTWJ3dnd0VnNrQXJoWGFjMjRBcGhiOFJmTzllZFBsS2NJT2VRa3F3amtEbk1XcENLdGhIMU1vWHBqaDRjaXdRODFURmkyU2dsUVdNLU9GUzgzLWFDRGlLekY2TWg0OGgweld2b3RydjMwVQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uMTkxbDNPRnN3allnMllvQ2VUS0loQlNEeXFCMzZEaGRRY1I5c0o2SnJjUnlBQkFFZnpGek16U3pYTUFIeEo2ZWppd0VXT2Q4WTJ4clQyWXJIbWZkX254azNobGpPY0p2VnlYUXk4eWlvMlBYN0xnMUtHNUt6WUk?oc=5"
   },
   {
    "kaynak": "Cointelegraph",
-   "tarih": "2026-12-08T23:35+00:00",
-   "baslik": "GameStop empties Bitcoin holdings less than 18 months after first buy",
-   "aciklama": "GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing.",
-   "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "tarih": "2026-12-09T17:21+00:00",
+   "baslik": "Wall Street already has the customers crypto wants",
+   "aciklama": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
+   "link": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-08T23:30+00:00",
-   "baslik": "COMMENTARY: AI meets its match. The rising cost of money - Reuters",
+   "tarih": "2026-12-09T17:21+00:00",
+   "baslik": "UK warns of active exploitation of critical Microsoft software flaw - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmpXOWlwN21jbFlHcVA4ckhZTlRqUktpOXBHekpGYkRrRS1VbnJLZVVWNFMtT1F5UUR3RlFEREQtSFpQVWY3QzM0ZFNYaFExVGk1bTFpV0lTeVlUSlpibGQ3M0JlNFdFSmM4OGFhZDV0c3d2bnU2MWIxZU9zU2o1UVF6bmxSN3hoS2xuYUNDdzV6YlNBOXhlV0pUMW9Ob0ZYUWYwRDY4VFM?oc=5"
-  },
-  {
-   "kaynak": "Bitcoin Magazine",
-   "tarih": "2026-12-08T23:23+00:00",
-   "baslik": "GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost",
-   "aciklama": "Bitcoin Magazine GameStop (GME) Sells 3,858 Bitcoin, Exits Treasury Strategy at 20% Below Cost GameStop (GME) sold about 3,858 BTC for $328.7 million and delivered another 864 BTC to settle covered calls last quarter, leaving it with no bitcoin, its 10-Q showed. This post GameStop (GME) Sells 3,858 Bitcoin, Exits Treas",
-   "link": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
-  },
-  {
-   "kaynak": "Bitcoin Magazine",
-   "tarih": "2026-12-08T23:15+00:00",
-   "baslik": "Bitcoin: The Whales Have Arrived",
-   "aciklama": "▶ Bitcoin Magazine Bitcoin: The Whales Have Arrived Did whales really buy the Bitcoin crash? This post Bitcoin: The Whales Have Arrived first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "link": "https://bitcoinmagazine.com/videos/bitcoin-the-whales-have-arrived"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T23:10+00:00",
-   "baslik": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdHRCTldkLWMzQ2VqRXZpNUlhWEVZNW0wQkxqd2lrSmYzb2JWOUVEVlNDTTRFdDVSWEdYU3ZHV0tLa0VvS1hFNi1NOElHUnRkNENXMDhSYzlnT2M4T1BsSnBtRlVWbDBobFZ2OEJ5dVVnd3JLOUtoVFZ3WkJRczRVMFZMazR1azdRSWJKRWQxX3hWWkZhVm1mblZxbzhhcDJqdDdUbzVzZlI2c1E?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T23:02+00:00",
-   "baslik": "World Athletics must maximise commercial potential when Dentsu deal ends, Coe says - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZEhqbmJMdmcwMklKNVBHLUtYM3JFczdFS0QtT01sNGdGZ1FPUmFvTDNKeHg5OUNHNWFYcVdDRFk2QmptRGlKQzF3U3JCbXRYc0VNNG1pb3liQ3pqSmFORG51SlZkQloyQUVkSGNfc1JxSjFWUXhHTmVidE1mamN1VDR1RGRvZFVUUEJhUkxOcUt3UmtRazdXMmM4TnI4WW41bkw5NWVmeXVtTGJvb3FkYno0QjRXeWNGYVVRQkljMDh4SDNzWDRjWkU4bFU2VmJP?oc=5"
-  },
-  {
-   "kaynak": "CNBC",
-   "tarih": "2026-12-08T22:49+00:00",
-   "baslik": "Off the Charts: Katie Stockton on if crypto is due for a bounce - CNBC",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYXJIdUw1WExtNGpFMk5zZG9WSFBEUTBEN1RJMUhGajdhdUtlcWYtaXBSaHVUR0V0LXBVa1lTQ18zdENiWng1U3lpc01xR3BmTGIxLS1wUEREaUhhT1h5QV9RMWt3dmxMdFAzM2tUTTdtNmM2emtUSjF3Z0hOejQ4MDZLUVdsMExhSzQwV2ozLThnaElFVW1zdDd2ejVVemJVS0V5c2xsM04?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T22:48+00:00",
-   "baslik": "Saudi Arabia nears deal to merge EA into Savvy Games, FT reports - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXVmb2VtX1NSSmtCRWdROE14bEwxdTVoNUppQ1hnX2JPLVNTOGcyZXZnQmpFaFhXTXpYVkoxQ2VFT3dSdGN0U3kyRmJJcnFULVV1S3Q3aGxfVE5HbXJSWU1QNmVjOUN5NVpTa2lCbms4S29YSHJmTWUxQ2ZXYTVQNFB1NzZmak5wQWNkdmViU01GWE05SExxNHhYS3lKUFVSU01CdEtseWhUd24ya3hRaFc1LTVlcHc?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T22:46+00:00",
-   "baslik": "Erica Yokoyama - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QblV1aHY3VERVdTNVQ3NfOV9OUl9qOWIyakRLdWpsN2RWNExXYjY0QmpGSHpMSnpQTU1pV1VTWHlWNmFSdVdxdWNxbGZDT09SNXJHWFo1MVRuajhqc04xUzNKcTJ0bWM?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T22:41+00:00",
-   "baslik": "US soldier's Maduro bets drew on public information, defense lawyer says at trial - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEJrOUd1bWlHZ29wYjlraVNBVVdJa0tZZ2lkc0NSZTNTMWJxT2lHOWNBQU94ek82WF9OeGpWc3JpWkI3UlNuVGpnZ2FhYXlsazVxaVBaSms4Vl9kWUoxZDR1bEVsMExtcWRvMS1HUnRNX2hscEdBMXJidmk3NFdaQmtOWUtGQmJwQ29wd3lVWDZiNHprdmltYkVXbzZkQWFLcE9ZbVE3bVFrZVc0VnVEemp4LVAxZG41cUo2YjVyZTNiUVE?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T22:40+00:00",
-   "baslik": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T22:30+00:00",
-   "baslik": "TelevisaUnivision’s CEO Daniel Alegre Is Departing After 2 Years - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR0JCdHcwWlp2OS1MTWd5Y1ZqODFFZF9idGkzVXlSdGxXSEwyNTlXVFI0VFpBUnJLV3JnemNQTlQ2ZW1KZUhsNklCODc1MFN2RnpuSnU5Q2EtejU0dVpWX3dMVUs0bC01aGYtZWc3aTlPRVlaY0FFampEQlpGeTFkNUFIVXROYldqS0doN0FqMWpxTUloUDBHOFM0eFZhOWFvNGkwY3lIcXc2VU5lUDdmbnJraGxlUQ?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T22:24+00:00",
-   "baslik": "Stocks rise along with tech shares; US dollar up before Fed decision - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T22:15+00:00",
-   "baslik": "Takaichi Needs Inflation to Beat Debt, Even If Voters Hate It - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTNraHA2MW5YT1YzeEJZUFk2QTAwYklXMnhSR09nTi1wTnRYbUEzZktUdkp2ZnlMcG5iX0N1Vzh5VjlPTkRYc2FRWlNXRnhXZzdWbzJpdndxQjNmbDdVbFZSV28xLS1EcFVxUk5qbGRNZkY4WVlGSGZMRmhZM25MVWhxaHpBVGR0dVBRSUJJVTNnQ1l4R2k5cU5feUhucXd3S1plUGkwVjJaMUdHM2FmUA?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T22:12+00:00",
-   "baslik": "COMMENTARY: TRADING DAY Tech rebound doesn't include Nvidia - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQXRPcGZkVHAxY192OXFILURJTG1TVmwwbmxtZlRQVmV3ZmNjU2dkbUQ0aDYxekdBVDd1b3hIX1J2R09mZ0UwZGlHem5tXzdCZzVHOXo2ODUyb2JYYzV1aS1GcGdWUTB5U1prZmtxNEk1dmM5cVoxcV9EZ3EtandnY25qc3NhdVIwTjJHVl9nVFBFWkN0RjhiU3NRaGFXUGtFaWhlUEdB?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T22:11+00:00",
-   "baslik": "US allows private assets to be included in 401(k) retirement plans - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOblpEM3JEMmc0UGxFaElZN1RuWlE5RFA1dnJjZXN1a3pxNm5kU1BJRFpOOHdjLXppYUMzXzlnbjBFazVfNVp3N3dDWHYzeklRMHFvSFJZWm5ObHN0aGI5cHYtNTBQbXJiNC1INVFOT0QxMlFrRlRLRlVzNGFrQjVjTERWSlljd01hRUtBSFZJM2Y3OUp0eElPQzhPT2hFeV9NTWF4QlliSHhVUEJiWFJiMw?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T22:00+00:00",
-   "baslik": "Breakingviews - COMMENTARY: World will pay price for Chinese drug addiction - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaE5XcUJNRXRHa2VONXlCSHN6Rkk5Ykk5QzZvYlBIbUd4cGprOHktSjhFYUE4VFRzZWF1ZVhzTWlWak01WF9rUkpPMjM1U3FPQ0FuOHdPU0dZTmdqRTNqalN5TUNtWXpYZkp5blJ5OVJwX1lnXzRlUGFXUDFtU3FjUm40NlBSMDJVVWtVdDMyWVFrZnhEcjZkdDRXa2M2Z3Vnc1NVYlM3TQ?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T21:47+00:00",
-   "baslik": "Jana builds stake in Regal Rexnord, sees room for shares to rise - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1JxUm1PVi1ORkdyci1PQ0pROWdZZFJIZUx3aGI3UC01OGhzam5FMVRERzRza01VbWd5dUl5OUdSV19JTWJsY1NIVmJGMDBOalNNTUl6VTBrdC11WjFKN3ZOanNzTTRna2dxSWdZTkcteGdzMjR5dlRELS1IeWlQZ3A1eGlHUXAzUlhLakNHSThBQ01TS2U3aHlTU05HOU0?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHpsYjdMMm1KSGplUmtKUUZ6a2JkeUkzSWM4b3Y1UXBlU3hKcDQwOWRKazFxNTh5WWpCb05IU2cxaDQ5VGcxOU9YSkRNN09NWjVQU1h2MkFmQ1NydkZYejcxb3dFS0xBM0hOM19qTGFHb0hVLVFQM0hHQ0E2S1FWZTd6WDJLTmFyXzlOeHgwSXd0NkZwS29wZ19YZlRnSlRvdzNrcXdn?oc=5"
   },
   {
    "kaynak": "Decrypt",
-   "tarih": "2026-12-08T21:46+00:00",
-   "baslik": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-   "aciklama": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim.",
-   "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash"
+   "tarih": "2026-12-09T17:19+00:00",
+   "baslik": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
+   "aciklama": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell.",
+   "link": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud"
   },
   {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T21:46+00:00",
-   "baslik": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids - Bloomberg.com",
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T17:09+00:00",
+   "baslik": "EXCLUSIVE: Inside the hunger zone in South Sudan as famine looms - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSS0wZjlobEtqQkxZTkhSR1N1dE1ETzlCWWQ4Uy1HdlZsM042N3lOWnl6RDlDRlk1ZzhUb3Y1NkhFRmRJSUJHUTY2dndvVXNLaGNLajM5Z3FBSTlmbGk1RnpQWHlxUWFDQ3ZJNFNWSW1aaTNXWW5janZOeUhIUjhmZUtPSXBib2RVZFp2WV9TVVM5RzRyUFRGbVd0bGNsYmdndmcwU0Y4TXVmOVhjNGlqQnNoY3A?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGp3N012UWFNaUJLbGgzaEpHeWV1MUM0Uk9DbUdSN1hNQWhFdHRsaExmQkpCZjUzLTdhQ3NtQi1aNUxtRUFYVUloUW5ndjNSY25QdmU0R2h1YkV5OXJ1QS1yQUR5TGhEdldtODNfamZ5RnFqMHFzaEtYWFpuUFQyWDRWZ2Q2ZHVjbEFEZVRPRTJFRC1QNDRR?oc=5"
   },
   {
-   "kaynak": "WSJ",
-   "tarih": "2026-12-08T21:46+00:00",
-   "baslik": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T17:07+00:00",
+   "baslik": "Corporate resistance tests SEC's vision for blockchain-based stock trading - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSXFiZThTRUN3RXFRR3pOWnlxTnc0eGN5dlV2dnRNRndFVWtoUURFelVCNFgxcTI3eDVsZHF3UG9TOFhiVXVwYThwdkhVOU1TMkIteDljc05pMGREOGVsd2t3cWdWV3NUdTE2RXhmS09GQ0tGU0FfSXpvWGc3bVQ5RVFkSUQtbGxqU1NEcTlQcGVyai1GdHE4Q2hHOFE1Y1JQQjlITDRibk00cFd3ZU9ZZVhrSE0zYkprcGxuRXdGWQ?oc=5"
   },
   {
    "kaynak": "Financial Times",
-   "tarih": "2026-12-08T21:41+00:00",
-   "baslik": "PIF nears deal to combine Electronic Arts and Savvy Games - Financial Times",
+   "tarih": "2026-12-09T17:07+00:00",
+   "baslik": "Andrew Tate charged with sexual offences against 15-year-old girl - Financial Times",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ1F6WjdmblNoMEl2Qnl2UnZmcWFySUt2eXlpN3BoNFBBV19IbUlQRkZCWHBoaXJ4UkdYS0x1UUNJWG0ydWgwV0JhR2RNWTdKdHpLVkxiSDBLU28zZXBXWFhubXhJMEpSMjlfNGlPZ21WRlp3NkpGT1JWc0lMUWZDNDlLLUg?oc=5"
-  },
-  {
-   "kaynak": "WSJ",
-   "tarih": "2026-12-08T21:37+00:00",
-   "baslik": "Markets Waver As Fed Decision Looms - WSJ",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZnhrSXF6d0h1eW5BX05jZ0s4d0lrdUd4N1RmYU5wa3pYOGVMZjRaN1lzaUsyX1pjWHJ1S25jR0pIT2ZGUVBnLUsxclNRZGVHM1V0ZWQ3bm9DdW1mcjJYVmdKYjV1UmNOb3hiZkNuRnNRRHQ3aWJvYmRfSmRwUjJJYjB5Z21RZw?oc=5"
-  },
-  {
-   "kaynak": "Bitcoin Magazine",
-   "tarih": "2026-12-08T21:30+00:00",
-   "baslik": "TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test",
-   "aciklama": "▶ Bitcoin Magazine TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test TD Cowen's Lance Vitanza says the quantum threat to Bitcoin hasn't changed, only the urgency around it. This post TD Cowen’s Lance Vitanza: Bitcoin is BETTER Off After Quantum Test first appeared on Bitcoin Magazine and is written by ",
-   "link": "https://bitcoinmagazine.com/videos/td-cowens-lance-vitanza-bitcoin-is-better-off-after-quantum-test"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T21:30+00:00",
-   "baslik": "Trump’s Net Worth Drops by More Than $100 Million in 2026 Low - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWDB6VHU0RmxVUmItM2lkT1N2TjFVcjljU0szMjFqMEpDbmJ0N2s3YVhpdmNfNE5QRWhZZUhRSEJ6VjFFcmlkRjFlLU8yOEpGTmdOc1ctWTNwam5XWGppR1JMZXRzb3lLclJuNEd3S182MENNY21aUnRHRm1yN1FiSFNKS0xGQ3JCUGtERXI4a0g5cW1oeXRPd2pWeVFLSFlqWWV2U1hJZTl5aDNYWHlaTA?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T21:27+00:00",
-   "baslik": "USD/CAD: Canadian Dollar Set for Longest Quarterly Loss Streak Since 1992 - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjV0RTZ5MVlzc0JWbldmajd6TUJBMFNXZW96M1JFcTZMZDFWTVlSeDdXSXVoVTFucTM3bW5GMXBseWY4WF96b1JTV2J0UTBxajVVZ1lBMFg1YmJRdldFckRnMmlPZFZRVnBzZHhkQkNHWmkzNGFRUlB2QUNTa3gxTEhVb1dqQUt5Mzd1ZlBFUERpaXRFQm5QSmtqMFJldFpyQi1nckZycG9uYUlSaUtDVlptLXpSUQ?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T21:26+00:00",
-   "baslik": "Anthropic’s Quick Entry Into Major Indexes Faces State Pushback - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX1JNUjEwb2hlUVRLZFpqSTBrTkdGTWNtdWJEMUNUdHZVbktJUTV6YTZDUUpVc0Vwa09HQXFoRjVSQTNTYmJBTE5obUJ3X2U0VEVYZ002a0owdkZyRXYySlRQemFpWC1TdVR4YU5IRjl6NXVOS3F0OURiS3BRZjdNQ2ZEdkctWlZjOUJIaEU0N0RLV3kyNnRhc0RwdmR4VGtiN2x0WkJKV1BVR2RtMTRDS0RsOG0?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T21:20+00:00",
-   "baslik": "Stock Bounce Fades as Nvidia Wavers, JPMorgan Dips: Markets Wrap - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeW5uWnRZUzBwRzc4Ni1sYkZkdUVZS0lUX0hrTlp2eXJCWU5GMUJKQ3hVOHpUUlYzM3ZyZV81UTZMOUYxdWE4X2xiQkhyWnl1NmRSQW9zQzhDVzdFNjdCLWh1Q2VtSHQwTEhRa2pBREV0ajRzdmx2c1ZaNDFfVllTa3drdndvN0dpVnZ3ajRfZWxDOUF0U1o4NTNGQmhIRGlzVHEyU0xCaU5jbk56azFuclN5SQ?oc=5"
-  },
-  {
-   "kaynak": "Cointelegraph",
-   "tarih": "2026-12-08T21:19+00:00",
-   "baslik": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
-   "aciklama": "The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry.",
-   "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "kaynak": "Bitcoin Magazine",
-   "tarih": "2026-12-08T21:15+00:00",
-   "baslik": "Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy",
-   "aciklama": "Bitcoin Magazine Architect of $62 Million Crypto and Binary Options Fraud Scheme Pleads Guilty to Wire Fraud Conspiracy U.S. prosecutors said Tuesday that ringleader Kristijan Krstic agreed to pay at least $62 million in restitution to victims and to forfeit overseas properties and cryptocurrency, including more than 1",
-   "link": "https://bitcoinmagazine.com/news/architect-of-62-million-crypto"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T20:57+00:00",
-   "baslik": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5"
-  },
-  {
-   "kaynak": "Bitcoin Magazine",
-   "tarih": "2026-12-08T20:46+00:00",
-   "baslik": "Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks",
-   "aciklama": "Bitcoin Magazine Jordi Visser: Bitcoin Isn’t Going to Zero, but Quantum Fear Will Hit Banks Visser-Labs founder Jordi Visser told Bitcoin Magazine TV that the Bitcoin community's response to the quantum threat has been \"shocking to me in terms of a good outcome,\" and that banks will have a much harder time adapting tha",
-   "link": "https://bitcoinmagazine.com/news/jordi-visser-bitcoin-isnt-going-to-zero"
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVEtpNGQ0b0VnM2pCYUlNQkRLREZ2QkMtd1c4MUpVOS1faFhyWE8wY1dHTDdJVGxrbUdDNXF3NWt0UlAxalBIVENuamFRLWpsWHplNkFjVF9vUEw1Xy1iWnp5YmNSY1M2VmVfOWk5dmc0TUpMcGVJM0JhdzJXNlhGam80VFg?oc=5"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-08T20:43+00:00",
-   "baslik": "Oil prices rise as Middle East supply concerns offset demand fears - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5"
-  },
-  {
-   "kaynak": "Decrypt",
-   "tarih": "2026-12-08T20:36+00:00",
-   "baslik": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-   "aciklama": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though.",
-   "link": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T20:33+00:00",
+   "tarih": "2026-12-09T17:06+00:00",
    "baslik": "Dollar holds near 21-month peak as markets brace for Fed hike - Reuters",
    "aciklama": "",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjdNV25jVGVlRlBVeWwxVnNwN2dsdGU0WENZRHBYTmpPMl9ueUtKUC1Ob0xKaTNDemlzYW9RRnJ6cEI0YlFJMUp4TGZWS3ZBTHoxMVktaEVmcDhKWXE4TzFrY3lZZExqenJac09mYmtsUjcxeDhWeF96Umtaekppdl9adnl3S0dXT1M4eHJzNHJiay1iT3E5VjJhUk1obV9Ja2NVajZGNDc?oc=5"
   },
   {
-   "kaynak": "Bitcoin Magazine",
-   "tarih": "2026-12-08T20:30+00:00",
-   "baslik": "Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K",
-   "aciklama": "▶ Bitcoin Magazine Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K Bitwise's Head of Europe Bradley Duke calls quantum computing \"the final boss for Bitcoin. This post Bitwise’s Bradley Duke: Bitcoin Will Defeat Its “Final Boss”, Investors Bought the Dip at $41K first appe",
-   "link": "https://bitcoinmagazine.com/videos/bitwises-bradley-duke-bitcoin-will-defeat-its-final-boss-investors-bought-the-dip-at-41k"
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T17:01+00:00",
+   "baslik": "Crypto’s Quantum Selloff",
+   "aciklama": "Quantum of Selloff The price of Bitcoin fell by nearly 30% in a 3-day span from Wednesday, December 2nd, as it now sits at its lowest point since early 2024. BTC has now lost nearly half of its value year-to-date. Total crypto market cap also fell to $1.7 trillion, more than 60% lower than its […]",
+   "link": "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615"
   },
   {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T20:29+00:00",
-   "baslik": "US regulators keep Citigroup under consent orders, FT reports - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbnV6aFh6blFUemRXRkpFWFFVeUlweDJSeF9uMjMydVpDT3JmZkNzSlQtSUFHTmNlVklWa2RRUk9KOWluWEdOdVZrUkdfM1o1U0xCaFlaZk9HTlRHM0k0MF9la21HbUZHLTNWcXQ2cEY0VkFzd09iVlVFSlFRVHBzV2YtMDNTWkxuVkNFUDE1Ui1wYzU5SWxVT3E3aDg1Wk9TMmxLanNDTXhjdU51NzVBZkVjcw?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T20:27+00:00",
-   "baslik": "Canadian dollar steadies ahead of BoC rate decision, as trade surplus narrows - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSHRPck5wS000b1NZSmFiM3pzZmtiUWJyemhuVTBhTUM1VUVyeHJvTllwUk03RXVTNVUwZGxxSnZJdEVza3A0di16aFhfQVZXRldqN2tXTWxLdElsakcteDhtUW85UkUwei1pV1pHT0RISUpwQ2MxVUpneUZEeDBTVWtONFlwcVJsdFEwNUR0UFdqbHhQME9GRVhRcFpsNlZfMEFPVVVjbnFQTG1Bc2hzQzB4RTNZUTc4?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T20:10+00:00",
-   "baslik": "ECB’s Measured Rate Increases Appropriate, Vujcic Tells Euronews - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ1JfNFBmc0duaFROWXIyR2tXNzBJNjhmbW8yUmowcTN0QUh6MXVXeTNBeFptMFQwYjRrdG1KY3E0WGx3NHpPWTZab255YUl3QWJtQ19Ucy1kUmhLSEZpWVpkOVAzazREMEhVbWdwci0xSDJhenVmRjN4ZDNNZ2V4eUhsY19sUC1lUVpMaUhhWnlFT0l2aDZ4aWZFbXJUZmIzQWlPTlU5bWdpUWRuRVpnYWxFaFI?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T20:10+00:00",
-   "baslik": "Canada shrugs off reported US threat to curb defense cooperation - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQTJlSlM1ZExDcEJpRzFBY1NuSFNia3RsWmwzWHpoTko0QzlqSlJGcHVrZnJUdU5kTnFndGVjTzlLZkxvZUlzWHRwLW1xZkNpRjYzWXZFYmpYRHd6d0RndWtxT2I3MmNZN3E5RHc4bHVzb0JFbUxzZzdHblNEc2dTSzh3OEVwUHNlZ3VOU3M2N3ZfX0hmTWYyX29FNjZ4a0k5MTNndDNoRmlJZXdQOVo1RDJ1R3E4RTFzUzR6UFU2VjRjMU5DQzJKUDNYbWpHQ3NS?oc=5"
-  },
-  {
-   "kaynak": "Reuters",
-   "tarih": "2026-12-08T19:55+00:00",
-   "baslik": "JPMorgan investigating alleged data breach, finds no evidence of leak - Reuters",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTVlSOEdrNF9jTk8wQ0RleHU4RVRFVzB0LVBjbWtKb3FrSG95VVMtMWk4b01yMWJKRWJ2cjRjNUlxaE50N2p4RkRHVmxjN0ZlcU9iTmNUaDdwR3l5VFpFUzFFN3o2ejFiYkFXRlhqdXRqdXEwSkN2YlMtTVJBTGtQOTVwOWI0X0FoLUZ2U1YwdDRyeWliNE5TLXVJTUtSamsxOU5FNXBDRnBGS09GX3cxbFlrQjg4MUNVUVE?oc=5"
-  },
-  {
-   "kaynak": "Decrypt",
-   "tarih": "2026-12-08T19:46+00:00",
-   "baslik": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
-   "aciklama": "Google’s latest image model introduces editable layers, precise color and typography controls, and more as the AI image generation race shifts toward professional design and editing.",
-   "link": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
-  },
-  {
-   "kaynak": "WSJ",
-   "tarih": "2026-12-08T19:43+00:00",
-   "baslik": "Stocks Gain as Tesla Continues Slide - WSJ",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa3M2WkcyaVlCdFFWbi1TUDVyU2phbnlzR3FCSFpSaEhWUk9hNnpzaWZuQVk5Y1NrU1J4bzZaWnhTTU42RTNXUWpLZXBsV1NCUVRWYVdwVzhQdnEwYjRzVlpPdW1VZEhDWkpUMG02SVdPZVllVVpGbnFjOElPUEpqdGJJX0haS2J5Y1Y2ag?oc=5"
-  },
-  {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T19:42+00:00",
-   "baslik": "Rosenberg Sees 10-Year at 4% by End of 2027 as Fed Forced to Cut - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaXh3NFFLZy1ibE02ZjVJTlZjYU4tdU5POVVIRU5YUGYtUG5kUlQ4cjV0T3dpR3hNNTk4eWpsajZ6eC1vZFJLRUFYVXFoOGpnc2FwZTZ5M2U3YTEtNzJFR1NSdXQ1TEN0eFREcUp4VGFrenVoTmE2WDVSbkVUTFNIMnIxMUtWNUxMY2dJX0pBeEt6V1lCcThaXy12T1BNdU5nZ3I0VEp5X0FPVzc2QkJfM3dwbDQ?oc=5"
-  },
-  {
-   "kaynak": "Cointelegraph",
-   "tarih": "2026-12-08T19:36+00:00",
-   "baslik": "Tether plans stake in Ethena Labs to widen its DeFi reach",
-   "aciklama": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
-   "link": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T17:00+00:00",
+   "baslik": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+   "aciklama": "Coinbase has expanded its Coinbase One credit card rewards beyond bitcoin, allowing users to earn stocks, cash or other supported crypto.",
+   "link": "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656"
   },
   {
    "kaynak": "CNBC",
-   "tarih": "2026-12-08T19:31+00:00",
-   "baslik": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns - CNBC",
+   "tarih": "2026-12-09T17:00+00:00",
+   "baslik": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027 - CNBC",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9lcU51MXVXMllKWlYxLWJTWnFoelB5ZU5fZ0lLakVQMWFPRzdaQzAzdWtRZ3BJMTJkX0YzVWpyalBCdnFXYTBidjY2REZELUxUU2p0T3dMamxPVzMxN0h4QUtZVEpTZnk5STR6OUN5MzVtUkRBbXfSAXtBVV95cUxNSHYybnByVlZJeWlEOW1DRW5YQllpNW0yTDRCX2ZkMW4xVzdJc0hZVGdLemo3TEZuY1U2X0tkTWpxb1dld3NVVHEwZnlEUjE4VWhqNGZNZWVJNWNzbE9YaVVvdnh3RTZrbXM3N0std0RqaXRjQzllR21Sam8?oc=5"
-  },
-  {
-   "kaynak": "Bitcoin Magazine",
-   "tarih": "2026-12-08T19:25+00:00",
-   "baslik": "Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements",
-   "aciklama": "Bitcoin Magazine Anthropic Bans Claude From Breaking Cryptography, Including Bitcoin’s Post-Quantum Replacements Anthropic has restricted Claude’s cryptographic attack research amid growing AI-driven cybersecurity and post-quantum encryption concerns. This post Anthropic Bans Claude From Breaking Cryptography, Includin",
-   "link": "https://bitcoinmagazine.com/news/anthropic-bans-claude-from-cryptography"
-  },
-  {
-   "kaynak": "Financial Times",
-   "tarih": "2026-12-08T19:25+00:00",
-   "baslik": "US regulators keep Citi under consent orders in blow to turnaround effort - Financial Times",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2M0bV95S1FvcWRrem5ZeWVXOGNPUjhRR1Fpakw2UnVUQkV6UXQ4bUkzem1CNnYwY081LXFtaGJhZlpaNjRsTEhReGlxMGEwR2g5STJGbGdFd0VlNWl2dEp2WnhBUExSZFNjQTZOV196UG9FUUg3YUNqWTA5MDl4R0dNcng?oc=5"
-  },
-  {
-   "kaynak": "Bitcoin Magazine",
-   "tarih": "2026-12-08T19:18+00:00",
-   "baslik": "Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground",
-   "aciklama": "▶ Bitcoin Magazine Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground Quantum fear won't stay with Bitcoin. This post Jordi Visser: Bitcoin & Crypto Are the Quantum High Ground first appeared on Bitcoin Magazine and is written by Patrick Green .",
-   "link": "https://bitcoinmagazine.com/videos/jordi-visser-bitcoin-crypto-are-the-quantum-high-ground"
-  },
-  {
-   "kaynak": "Decrypt",
-   "tarih": "2026-12-08T19:16+00:00",
-   "baslik": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-   "aciklama": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027.",
-   "link": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYjZiN2NBREVXbm5ka1BmTlh4SW42c1Nsa0tFS0RzR0JXVjJEZWM2eWZFSkZYaDRQTkxEaFR1OUh6UDhZUC1SY3Z4Q0lkWWRnMFZfQUVQVGh1a3cydXphRUVNdVBWeWN1MUQzU2ptZWc4Y0pPODRFT0pJakkzQzdwT01zQUUzenZGQjU2RENxZw?oc=5"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-08T19:16+00:00",
-   "baslik": "French startup Alatyr targets first data centre in space by 2030 - Reuters",
+   "tarih": "2026-12-09T16:56+00:00",
+   "baslik": "Storm kills at least 11 in Paraguay, knocks out power across country - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2JpVTdvNWpLNmlTZENnOGpVc2FJQ2VUVEcxanVOSUx5NjRjZDBUZ0F1eVJoMWU2Yk9rXzMxR054Q3VDanQ2WU1QbFBUUm1lR3MtTmFuQy1iVXBwSlN4cHBjQ21CWjJVcGNsTkQxSlNMWUFKVDBiMkNfYWRzelFoZXNFR0QzZk44c1c3WVhSY2p1YXRCUElXTF95LUVyYVp1MmtkTVhEZFN6bjlsYTIwNUVWWXF3VGUxcm5rck1JYUJDdw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdXNjYmpXdFdCZERfZmZsd1NoQW4yeGtqQnBFVTVzMWlZdnU2LWxHR3ptdmJLd29HX0xsU3V4LXo0b04zLVhqVDAxck1Fa1pBSmtUV1RkaF9DZlp1eDFYbUt3NmVuX1RpNURaRVd3UWZSXzJmbHQ5djZuUzZjcGNkektIVjlNUEZQY2F0VHZnU0hnOTRFSG9oZllmVnFkN0MwQ05sazExWlk3UU5zb0JB?oc=5"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-08T18:56+00:00",
-   "baslik": "Brazil gains new unicorn as Uber-backed funding values Mottu at $1.2 billion - Reuters",
+   "tarih": "2026-12-09T16:52+00:00",
+   "baslik": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMTNXLXdEY2pZVEtTNVgtV0JldzRyNjA5eGZNS2EtcTRON1BncEdpVzNFdzc1YVpVaFFQdnIzYUZrTlNUMDF2OGl6NTZ6Z0VkYk5RVDFxRlV2R01kMl9zdHpxOTAtcU9hUDhJQ1JtTFZQTDVGV1hQZFNHZGxBSUdXZHdqT293SkhySlRyREw3QjlubEZ3T1RlMWxqTG5kNVZBclhjSFB0TEk0UWZVRlI2eVc2cGNzN1F1Z2RVYkhR?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-08T18:49+00:00",
-   "baslik": "SLB wins contracts to support Chevron joint ventures' drilling in Venezuela - Reuters",
+   "tarih": "2026-12-09T16:52+00:00",
+   "baslik": "Megaspeed says it never authorized Chinese businessman Shuwei Shao to act on its behalf - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlV2VXlScnh3TTRpMEIxc3Z4c0p4VDFYYm1nRTlwVURWenZoYW9IOC1yRUR2MlFnczZtd3ptdDZaTkp4VDFRS3JHYnJqbFRCTHhOVll5YWZYOTV3N2FITEtQdXEwbDhmM3JYemZ0eVNzLXBuVEdiQktkM3lQNE5FbkZRZlNRNzByTzUwdzJaWERKNmtRQlVaWVh3WkJZalY0YXM2clBFVjFoanhNNm96TENMQy1ad1hWcUt6WA?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOENWeV8yUW8zaVpZMDN6TFBZRXZIYXVNNTFhWHVtaVR5OUF3enN6Xzhnb3dOM2NodmhHcjZZRlJHeWU3LW1WZXhUakRWazVTVHo4cmlNbm5LcWpTMERyc0dnTmxvbFVkUktpakwtRHVTMWt6eVFONmxZYk9OaUNzRnlKSzg1NHdCaVZOQzIzTE1FMVl5MTJnamNoLTlqYjRYNnNCS0ZXajNmMGZza2tmNXJ2clNKTTg1cmw2Vg?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T16:51+00:00",
+   "baslik": "US Bonds Gain as Traders Eye AI Trade Risks Before Fed Decision - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN09yNE1lb19QMTNuSDJmOU5IOEtaOGFLOGlFd3dXZ2RIRl9lbG1PVUpWRnhQWDA4dlRsT3VwYlp6eEZaN1pCSVl3V0tIcW9OOTZqOGdrNTZVc3gwaDU4dzh5WUE4c3pnbngxd0VpdHpCWVdGMW5QeEd4ZjV5WF9iQUNoMkRobTNTV0ZKNkIzX3g4NkhWbVBWcUUyTlZpNV9fU0drbEhodTJTUS1wZGZvU0s5Yw?oc=5"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-08T18:41+00:00",
-   "baslik": "COMMENTARY: New Israeli leadership may temper Iran war, not its path - Reuters",
+   "tarih": "2026-12-09T16:49+00:00",
+   "baslik": "Meta loses court fight against EU ban on targeted advertising - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWmY4REdYNUNWMGo5Mk1YOVlTWUhQeHpld2RQd3IyT3JucUNTNXJPNmMxcUFBR21LelVFMmFMaGU0S1JCM3dvYVdzNWhZZ0N6em9YSmV0N2xaX0xlRHJUamxaRWdUZDgzQm1oY2x6Q2trLUhrVVdWQ19SanpuTVZNaTVJVG83SnozMTRtZTZCcnlza0gzS0x6OUgzOUtPM0tXandxRTBSVGFDMTdZa25uRV9iZGkxeHp1a2p0ODlqWk5yTk9JXzVuZi1WYw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkNUalkyRDRzSmlQdHZHSU1CT3VfZ0dSY0wtbjdSSVRPRkd1eTVsaVVDbWh0a1ZVTWd3czhoUWMtS001QTVDQ2pBZ2V3MTI1SkF3LVR5VGY1dFdqOEJkNk1yWFJBRmRtTnc1VG8zMERTTDdFdHVQQ016R05kZlZqaDlESVdXS0hhWTdtanlqbEJ6el8yVzFQWS1PaXJZd0dvYXd2YlBIV2RIVEd2RW14WDNZRmx5Ni1NZG1HVTVXSk5LT1BkV3ZV?oc=5"
   },
   {
-   "kaynak": "Decrypt",
-   "tarih": "2026-12-08T18:36+00:00",
-   "baslik": "Microsoft Wants Governments to Put Legal Limits on AI Development",
-   "aciklama": "Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue mounting.",
-   "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development"
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T16:44+00:00",
+   "baslik": "Stocks Rise in Toronto After Bank of Canada’s ‘Dovish Hike’ - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHNSMWdGMHhQbDZTbTN3Mm9RTXhXMXlqSFlwOFRhUjZyMTc1NjJENUpkYy1VTkNqQXdSSmdBUlZuZjdOdzFabS1PSkt2eXhzRDNVZ095N0hQUmM2NXdiV0xKaDgyVDNWMGxGRk45dnRQYnF1eVQyanQ0cXZqS01nVjVCT1poYXFnbG5NOHc3VFFGdVNDUHZZLUVEYi01OG5TR3M2dUxQVXpXOFdIYS0yYWp3?oc=5"
   },
   {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T18:29+00:00",
-   "baslik": "AI Shakes the Technology That Protects the World’s Secrets - Bloomberg.com",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbTNzSUQwSzRzMjFIMHR4cno0QXltU281S05mZC1rbDhMYW1Dd2JfM1VCZUVnZURseHh0dkJYaEl5bk9YQzF2X0N0eFRNLXRDcGdEUXpVLU10UXA0M2lGR3pYZW4zdmZma0I5c1UxMG9CbkZrS2Jsc3Q1TWNkN2MtVE5GdFl6VDJfNE9QUzdKQ2xjMk0zUjBGZnlrM1RPMnliRHAyaWJsc2ZCOWlja3VGUW5EWUZwa3dpZVhn?oc=5"
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T16:42+00:00",
+   "baslik": "Starknet open-sources post-quantum Layer 1 code with plans for early 2027 launch",
+   "aciklama": "Starknet's quantum-resistant base layer is already running on a development network ahead of public testing.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-starknet-open-sources-post-quantum-layer-1-code-plans-early-2027-launch-452637"
   },
   {
-   "kaynak": "WSJ",
-   "tarih": "2026-12-08T18:28+00:00",
-   "baslik": "NYSE and Nasdaq Rivalry Shifts to a New Battleground: Tokenized Stocks - WSJ",
-   "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbHM4ZGJ1LUNTYWVmTVBra3pxU2tnYTZUbU9VaHlFV2RPN1Nvc0p5RXF1RnJISEFFS0NoODg3YUFXeUFZb2lEbEZSV3EtbGcwQnE1SlYxVjBmTGRGZVRSZEtRN2pCREZTWXBfdlpTYTd6U2E5VHVaNGdmNHZRQnlpcU91QzAzbHRfalZ0MTY0VFlhUUoyZ2pyOFRBVXZnWlZnZHB3eTJHS05USFdEUEUxdUZ5NA?oc=5"
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T16:34+00:00",
+   "baslik": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+   "aciklama": "Cboe and Ondo will explore bringing Cboe-listed equities and ETFs on-chain for non-US investors and a possible U.S. tokenized stock venue.",
+   "link": "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638"
   },
   {
-   "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T18:24+00:00",
-   "baslik": "Wall Street Joins Race to Save Crypto From Existential AI Threat - Bloomberg.com",
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T16:34+00:00",
+   "baslik": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000 - CNBC",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTDFVT0E0enBlMlpSLXM1Um11TmV2ZkpsRWFYT2NsT3ZDSE94b3pSNmwxNmRpbkdmZmFIZ0lrN0Itb2lRRlFkVjdpdFh4bnJZUnh6dXZnVksydXdXNm1WQXNIU1hTekJ6OWRGNmctYmlFX2otWVl6dU9IQjZ4UDNDbnA5Y0prMXA2ajRlYmpfbndxWUwyTV9uY1RfSm9jUWVfSGxMVUg2b0IzX216WXdoVG5rR3loUQ?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UYUZCUmI2QXJmOS1DZnpyekNSNzA2ZG9penYwZ05nTmtROHJBbmZDcjZ4V0R0X25rdmEyOVZhM1BoblVMT3U4ZDJSQnVsQTNMMEJrVHFsTDYyYUZxeGFIcVBad0hscEHSAWxBVV95cUxQa2YzX2lOODhpMGR1YjhkaThUWkNvMERndkRFZThucEMtSkoyMVVkNHRiVGl4ajZYU3hBMnV1cmxxR0cyZTVhbXVnSl9wN1g2NmhQSWZTcW9RYlJkcnRKNVFYYlh4SXBpUGdZZmU?oc=5"
   },
   {
-   "kaynak": "Financial Times",
-   "tarih": "2026-12-08T18:23+00:00",
-   "baslik": "America’s demographic turning point - Financial Times",
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T16:31+00:00",
+   "baslik": "What are EU plans to cut high-risk reliance on countries like China? - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZXA1R0tGQ2E1WnZmWVl1ZlY1RVNOZVNIUGtuSEswb1VIekpLdFBFUjY0aE9kNDBoTWpMR0t5eTBEQXNoRGlrRUlicHhrYkkyOXJjNzk0bDNNNTNlX0lTNDdVNFFQUlFUT2Zpd0ExYlAzRWNBQ3dzZ1dRWUxXeDhpSmdqekk?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVF96SkRxMlBHWHFoWEU5cFR4S2dmNUxNaVBMUXJkQnFaNlVWV0VJaWJaUE5kVkRjSHhtRmFaQlN0dk9YTUdNZUxsSHU3X1JlV3dvVV9lVWVQOHVLZ1UySGxTTUhMT09xaUs3cW1iSG1CZGlsRVFGV3Vsc1dBamNQLUVTY3NvR2xEeFNmdXhNM29mMHFtNUMwTnhYci1vVzNwZWRIVlRSSjVVYno1OEE?oc=5"
   },
   {
    "kaynak": "Cointelegraph",
-   "tarih": "2026-12-08T18:14+00:00",
-   "baslik": "Crypto in 401(k)s gets new ground rules from US Labor Department",
-   "aciklama": "The rule outlines how retirement plan fiduciaries should evaluate alternative investments, including digital assets, without requiring employers to offer them.",
-   "link": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "tarih": "2026-12-09T16:27+00:00",
+   "baslik": "Bitcoin reclaims $50K as markets await Fed rate decision",
+   "aciklama": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
+   "link": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T16:16+00:00",
+   "baslik": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
+   "aciklama": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet.",
+   "link": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds"
   },
   {
    "kaynak": "Reuters",
-   "tarih": "2026-12-08T18:13+00:00",
-   "baslik": "Breakingviews - COMMENTARY: It’s easy for CEOs to be like Warren Buffett - Reuters",
+   "tarih": "2026-12-09T16:07+00:00",
+   "baslik": "Ukraine says it struck two oil depots in Russia's Krasnodar region - Reuters",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd2E4Z253T1MyT1lnUGh4eU01bWlqSERzRWpDaUlhTk9GSDFyTDd4Zl9LLU1CbldrdDJaUkd2RVoxU0JHeG04OFdhYnFneElfUk1McEpFZk9KVHFDN0ZXTWxodGwxUU1Kbmd5UVdtRWxONjVxXzljbDRqaXVwb1AtbU1lQWZnM3gxcEtoVnQ3RGJ2aV8yaGUzS3BTdDJvZw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTk5S0JuanhtWTB3SGloSHo2TDBpYndnSEpkSG9hbWZzbjVsa0hxUjh4V1VQNmVoU2d4d3BUQ2ZyMTZ2NkdQdVlXM2F4UTVLUE1FZGQtV2JHOUhhdl9nSWtTNl9ESDhQREZDdVNveVZLRTNBTWZabWJEVmQ3ZlQxVGg0VkpEd2tzbFpKTHlraGc3ZV9FRUE2R3pwMnlYb3BIZ2hiZnd2RnhDM2JKLUdEcUJn?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T16:06+00:00",
+   "baslik": "Citadel Securities Warns Credit ‘Regime Shift’ to Widen Spreads - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVzZzRkNyRlpLckJhaUJZY2NoYWQ0NjJZTERQQ3h2T0NlU0hnbUhYbmQxcTFQWXR1T1pwRm5kOW1QOVl3X1JyT3pCR2pVeDdkTmZvU3BaNFVjQkxDV25MOVJubHRZalU5TnQwd3EtS2R5RmRvT2stVWpTcTZKemUzVVNDWnZWSnJfOGUtc0ptZV92LXhVR2xjb1hMME5zdTV3ZkFaZEhOZENnZGFwbUZRRkVR?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T16:01+00:00",
+   "baslik": "Ethereum Foundation targets early 2027 for quantum security upgrade - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMElCN2hWT204ZU5wWWJDMWtKMVA4WTQxMl9vMEM4NnJaQkFmMUV2bV9EbUtiVGJFQWZFaUhFYXMzalg1VUVwa3hvbXM0STlFXzdtZzFISTlBODlMRHYwTVNtTXNqd0tyZGxlelk5YzRzVmpFUGVOUnNPUGl6aVhCLUZlLXRLTXQyM3VUZG44TE1WZnJGdmY0SnBRclUxT3NTb1JEZzg4T0IyV0s3ekdB?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T16:00+00:00",
+   "baslik": "Anthropic bars Claude use for new methods to break encryption - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T15:57+00:00",
+   "baslik": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUE9wS19OTDQwQV8yUWJVXzlqdzBHdF85QjE0MGJQZDlJeFd2MVFKS0gtR25IeFJLVU14TlBYNFhKTHEwTFU1X09LMnozN2RQTlhDUFhTTGpXalZNZm5iamVmOWl1MjdoQzk5V3dkaG9FLWhac0lTZkdzSHNMUHRwX3l4N0RycTk3UmQ1V1NST3BLdk5mN2JiVkRaX1M5WlktRXRnVzBaSnJ3eFZQc1FGajZtdHk?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T15:56+00:00",
+   "baslik": "French Lawmakers Propose Five-Year Jail Terms for Using Privacy Coins and Crypto Mixers",
+   "aciklama": "A new bill would criminalize transactions using anonymity-enhancing crypto and make holders declare self-custody wallets over €50,000.",
+   "link": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T15:45+00:00",
+   "baslik": "Spotify cuts 5% of jobs as it reshapes operations for AI era - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYUhTU0FCNlIyd082c0Fsam5feU9BTEhPb0dSRW1VRHl0WXJibkZUWDNuMzFHRlpBTU9mbThYbndfcFg0NXpsdXVoczBLNkRhNC1OSVd5ZFdyb1pBOGd4eDVvM0tpaGRuTUhsdDY1V0thOUU2bENjelhrTTJjeWpHRndrNDgwZmpXM0E?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T15:43+00:00",
+   "baslik": "US existing home sales hit 16-year low in sign of housing market stress - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPODhHdktwYUtMaUVnTUtETG00U2ctVExOX0lqaVlXa0dUbjd5ejV5TkN4SFdTLW9DSzNNdGN1cVZ6X0RMcENVWVVLblFtcEdLQUM1aDRIZnM0dUs1Si1XSUNTenpfVWZ1dWZ2cWgyOGpfWU9oZU1XTXd2dXYzby04M3RRYlE?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T15:30+00:00",
+   "baslik": "US Existing Home Sales Plunge to Second Lowest on Record - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjAtZEdPV2xRazJOdy12QVB0NkxlVXNFNHdKNF9CcW90Q2dfWnpaZ3lKVGkwSGh1VHJmUUlEcWgzLXRIT0ZqUjlVQ3NmaWZZZDNoMTIxSjl0MEh5ZFBSSWFDVnd1Q3Z3Zm9SSzNQUXJKbTU1U0otNVlPZkRWZ0NOZmpVT1NTTVJjUlZzVzg5OWhJZFk4d0ZmZDRVRjlzR1NyN0lweFNBbVhTUWs?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T15:28+00:00",
+   "baslik": "How the Fed rate hike can affect mortgages and affordable lenders to help you save - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9USklFRlIzWVZ1b09pZkZFcExQMEZ4UmEwZjYwODYtQkJYanlFMF8tTWNxSjIwVGktSlVVYmtZRWJwWGJyOWxrU3V4Wi1tYTh4OFZ0bUNQcHJZb2xzNHZsdmZBbk4zUmlPTGZFcnQ5NDMtWnozZWfSAXtBVV95cUxNbTI0NWRzWHo1ZmQzR2lHUlltOGdYYURjbjRaSmIxWEFuUEtDYzlhVEVkRER3NmRiY0F6dXE4aWVvNjJxanVLakF2WDhxaC1aak5aV05UZDhEUEtZTkY3UnNjMk9IY012d0lDbER0NUxXRmNVdHlFTUo0WUU?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T15:26+00:00",
+   "baslik": "Authorities race to contain spread of Nipah virus in southern India - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdW1zLWtFbkx1dkRWX2R1cG56cjZNbUg3QXNaODdWVlF1WWlqcmpadjNhZmFoa0JIdHZpdjJnSzlYZ3JiZUpVRXpPLWNFVnQ2Ym1kY3VrNENnY1VDMnNKVHpzZ0xyYlRUTlZVdFhvSDdrcVdEVHFzcEJFMDMza0pmbndnZUp4amo4Wl9DTGpCdXZxWjJ4M2JZV1VjZUNheTZiemFpTUt1Z3dyS0VhZWRua0xia1FTV3FWRVltNnAtcEZIQQ?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T15:21+00:00",
+   "baslik": "EU to target magnets, inverters as first step to cut reliance on China - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T15:15+00:00",
+   "baslik": "Lululemon investors brace for prolonged turnaround despite new CEO's overhaul roadmap - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPM0RZQW1XY1JteTFYeWtoaW5ZVnNMNExNbEJFRmFFT1FYMzY4MW9tYjVGekl0MmQ2VmJOOE82YTluMHlyaTFaM2I2RVB5cHJvZUo2N01iV2hZQUY1U2Iwd3g4Z3hLZkNZRmVkQjdtajl3Um9XTllSOFo5RGdqOGV3eURCVnozRHpJOVdqZzN1TS1pR21Vdk4tbU1lNzRoU0lnVUZwWWFjdlVxbUhEdXZOZ0s1STJiOGE1NTQzYXAxWUxzQmQ5NERQcEtMTmI5cEVqTUFHdDZMbWs?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T15:10+00:00",
+   "baslik": "Carrefour becomes first global supermarket chain to have stores in Ethiopia - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWWZZSjdoaEVXR09yblRMX0U4SXFUYUpMS2gtZUh1MHZmOHVxZUcxX05Ja01vQnV6QnJmRlZpSGsyZnRJQzRxRUt3bDIyQlRldjAtNFhMS0FfTUJuZkVZM2NUU0ozR3pCb0Q1SDBBRkVsSmhHRGVBSnZRRnY0TGVxQmVUZ1VERU5XbVFWT2FPRzFreXJZM092eEdDZE5UN3hJTjdYc2pLVWcwLXc5X19JZTY5R0xHaXVLRXc?oc=5"
+  },
+  {
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T15:00+00:00",
+   "baslik": "Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown",
+   "aciklama": "▶ Bitcoin Magazine Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown Finney Foundation Executive Director Conner Brown says Bitcoin is closer to a quantum fix than people think. This post Bitcoin Will Be “Quantum Ready” in Months Says Finney Foundation’s Conner Brown first appeared on Bitc",
+   "link": "https://bitcoinmagazine.com/videos/bitcoin-will-be-quantum-ready-in-months-says-finney-foundations-conner-brown"
+  },
+  {
+   "kaynak": "WSJ",
+   "tarih": "2026-12-09T15:00+00:00",
+   "baslik": "Homes Sales in November Plunged to Their Lowest Level Since 2010 - WSJ",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaEhRbnpWMC1FaVl0QjNkSV80bnpVelpFQ1FxXzM3QS1pMk5SSTN1VDVwWHpiSXRfNDRCTXhKakhPV1NVSUNvSXFZQkdvSEMxMWlYQkRlZ0RWQktyLXB0XzZvVUJkTE53SVR3NWVaODhVMUc4RWNxTnRRZlVKQ1BqOENDeXREdGJITUc2ZUVwckkzYXRVMGZpNW81cUxqMWV1WFUzLXRFeF9ieDVsTXc?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T15:00+00:00",
+   "baslik": "Gen Z are not ruining the workplace - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYamZWNnF6UHpLX0h1QkxkYjlsNlJaYmxRZXhOLW1TaHVGeEZIU1M0bklaUDFaeHZyOFVrRzRLXzRhUWRZa1ZVcWtqYUZaZlhYbmV1R1F3c054OXg5aUlRY2thRFlOalRPN0J4RTJ2aFc?oc=5"
+  },
+  {
+   "kaynak": "WSJ",
+   "tarih": "2026-12-09T14:57+00:00",
+   "baslik": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China - WSJ",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa1VYdm9zSmxPVUhNRVYwSWFhOW1MaWdMWHRmR1JJWkVwdlJiWDM2dWlNWTVwbWprRlhRT3pBQ29rTDNnQkxzQ1hyMm43S2pHalJ3ZGRHWjk2c09FUWw4ZWluODZsODMxR1BicEZudDhRcmRTZFdTNEIyRGlJRVdtdWMtMVdWdEl4VzE3U0IyRm5vcmNycWI4NTZETkxpd3h3OGpNM2hsVm4yRlRkNTIxU0t3?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T14:46+00:00",
+   "baslik": "Mexico's headline inflation accelerates again in November, risks persist - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX2NOODB2YlRjdFJKSG02Ymwya1BvdjVnZXJOSDcxcWMtRmJEcWFDVW9QQk9pNk5tZ2ZLQmFUOFJDZURxa21jRXIzZml4cl81TGRaM2ZPUG5vendQZkJxUHg1UURZQklka2hmQkRDSUxuMlFrUkVxQVFmUms0UGhJUERVQ2J6RktxVWdHUS13ZXVTMnBmUGl3eVRvcl9JVUhoSExRWTdLUQ?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T14:45+00:00",
+   "baslik": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T14:41+00:00",
+   "baslik": "Polymarket says secured funds and pledges top fundraising target",
+   "aciklama": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1 billion round.",
+   "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T14:40+00:00",
+   "baslik": "Ethiopian Airlines to manage Mozambique's state carrier under 10-year deal - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMHM2QUNPX3RRMDdGc0RGQ0dfd2FCOVZ3SWJYUlp4VHZYWkE0UUYwUm9tLVRibWIxWE5mNTM3UjROOUdqa0c3YVJLN01xT053OERHeExlanREZFRXUndIUGF1b24tSUhqVEFqcGI5SklreVEyVGVWWTlpRTVUNnZYcDF0cjB6dENYbldwSFBxRGh2ZGk2b3NWeURFaHFldm5lZUxqSlN3?oc=5"
+  },
+  {
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T14:19+00:00",
+   "baslik": "Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below",
+   "aciklama": "Bitcoin Magazine Bitcoin Price Nears $50,000 for the First Time Since Friday’s Break Below The bitcoin price rose to $49,892 so far on Wednesday, its highest since it broke below $50,000 on Friday, as spot bitcoin ETFs posted their biggest inflow since Oct. 21. This post Bitcoin Price Nears $50,000 for the First Time S",
+   "link": "https://bitcoinmagazine.com/markets/bitcoin-price-flirts-with-50000"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T14:16+00:00",
+   "baslik": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+   "aciklama": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
+   "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T14:00+00:00",
+   "baslik": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+   "aciklama": "Decentralization Research Center lands 2027 funding from EF and Bitmine as post-quantum security concerns mount on Ethereum.",
+   "link": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T14:00+00:00",
+   "baslik": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tLURkYkpDaWNZRkNleklmaU1yNTJrdHNwam1pUER6LVdBU3FyUnNoZDBaY2ZkQnB6M0RpZEZBVUhYdGl4VnhiZHVNSGJXdUNnempLRmVFeUEwVm9LSDZzNzctMjNfZDNPNGhj0gFwQVVfeXFMUHNIRUNmZkM4U1FrZFM0Tzd1QWJGT0pHTEwxblRaenpQMlhkSkh3bGY3OG0zWFBlNlhpYWh6TmhVM1pCcGkzTkN1RThsX3NSaXFRcUJfYzZ3cWoyaEt5YlpNTGVDaVVuclZBWldfall1WQ?oc=5"
+  },
+  {
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T13:55+00:00",
+   "baslik": "Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October",
+   "aciklama": "Bitcoin Magazine Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since October U.S. spot bitcoin ETFs took in $418.13 million on Tuesday, led by Fidelity's FBTC, extending a two-day inflow streak after a record $6.2 billion November exodus. This post Bitcoin ETFs Pull In $418 Million, Their Biggest Day Since Octob",
+   "link": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million"
   },
   {
    "kaynak": "Bloomberg.com",
-   "tarih": "2026-12-08T18:12+00:00",
-   "baslik": "Wall Street Sees Record Muni Sales Above $600 Billion in 2027 - Bloomberg.com",
+   "tarih": "2026-12-09T13:54+00:00",
+   "baslik": "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry - Bloomberg.com",
    "aciklama": "",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUpfLXVhcTA0ZkhYOUUwZVBmTlU2bU14ZDVhVHJLNGNtSkJlRXNDTWRYcU9iMk1fUzBpUi1hRFdMTWVuZmdGM1VQcXdfVTFyLWRDY3oyWFRPQWFjUDcxQXJnaFFTRlR0UDNZUkZJaWl4Rnp4X1VLa3c1VGZSaFF6UUY5Vi1jUVdmOXdkWmsxcGhBVWNqSlZlTk1BRHZxTTdwdFlyZnR1dDFybHZHMVhBVw?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2dDb3NTcXVtdFFqci1KYjM2eUpabFZYa0ZVeGZieVpMUmE4TmdEeVJEVy1LMEIzcGY3RkZqTEljVWhtMWR2RkUzekNBaDVXWHVPN1J3Wi1DZnh5NDlEc3dTNFJrM1dwQXlxcXB0SlhrQjROSHN3YXc5UnhSQUtla2NCcWx5cGs0dVVKYWNSUVpJM2xVS09BR0I1QVh6T2JhMHFuaE1peEV4ODJIUDc4Ujdsdjg?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T13:49+00:00",
+   "baslik": "Jim Cramer's top 10 things to watch in the stock market Wednesday - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYi11OHNYOEtnRGZoWi0wclA4SlAtT2pwX2c0cjdxQ2N3NlhTcU1VVWE5NTV6dUx2dzJnaVlMaTVMUVkzclMza1NOOS0wdFFJd3FEZVV4ZTlKMVhvTTJrMFR1V1k0YmtjWlF6aVZOdGUxYnIwbmI0NE5XdEFQMVk1SlEta0t4VkJoU3lzclMzcWFFaWxlVDJId2pKdnhSd3dFZ3RaVDJ5OXg4aXFVczJZam9JY2duUQ?oc=5"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T13:45+00:00",
+   "baslik": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+   "aciklama": "K33 says bitcoin likely reached its cycle low, with choppy trading the most likely next phase after last week's selloff.",
+   "link": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T13:43+00:00",
+   "baslik": "India's Tata Sons to tell RBI it will list within six months of shareholder approval, sources say - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRm1NdTZyR2xzWkVCWnZTLWdBUU1pVGJ1S1lRWmNRckpVTTFEX18za0o0eEx2SGJmZFpxbnBrSmptODg3THRTdGJLSVlnX2VFUHFCa2RPWTFLWmt2aGpTazhTLVA5N0Mxb2RPSU5iaGlUcEV1ZW81VHVSc0tvbTNKbEVCWENpVzlyb3RNMFgweERLRjlGa09pZUk4cll5U1NGZVB0cEs5RExSblFqTWZSQlZISk8yT1V1RDVz?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T13:40+00:00",
+   "baslik": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+   "aciklama": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn.",
+   "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T13:39+00:00",
+   "baslik": "Google to install quantum computer at MIT in first on-premises deployment - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMU9USTFwZU85dGVibHVhdGFKc1I3cW1ZRlRrM25XOHhjcGE1c0ZPOXdneHZ6aEh1OGZJYllLNng5NVlFQnhFdnZjc3lUVFVxenE3NGxTVHc5XzBPOElLUnpOQ2IxTHZHdnZoRHN2cmVVMXZ5ODc0QUpQdWw1ZHpOdGFaNzF2YW80LXhRLVVzQUFsUVQ5czJWZUlZaXdRcXZ3emZyMno2U09QVE9zdlB0ZA?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T13:30+00:00",
+   "baslik": "Bitcoin’s race to post quantum and post AI: Will it upgrade in time?",
+   "aciklama": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
+   "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T13:30+00:00",
+   "baslik": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+   "aciklama": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
+   "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T13:30+00:00",
+   "baslik": "EU tools up for prolonged trade conflict with China - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdkRTbU03QnBXaExLbjROMkZyX09hSmF5MG5UNHpoRXUydnFoTGtSOHBpTG1HSkl5RmpsQ0lDWGgwVm9ZVWVZWVROc3RxT3BBaGI4S2xhZWhSNkZUSk4zVmhILS1MM1lfSW5ld1I4X094SUVPWDBVV1VtQUNrNXUxcjBMcG4?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T13:25+00:00",
+   "baslik": "Standard Chartered's Geoff Kendrick on cutting his year-end bitcoin price target to $60,000 - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUFdETmJOZ3RLaVdHS3FDZ2U5c3VwWjV3cDVkSnYteHBCREVDWkhyaW5DYUI1V1hFc0JpTmM4eHA1Q3RpZWZUcEt0bkRyRldGQm5hb0twb25kWE1Nd0ZHUHBmb0RyQldHa2I4dzJsbUh3amRPYU1nWHR3TXZhaGhRdFhUeDk5ZjQ3RUZWNWt3bm1lWm16R29oQUJKcUowZ0JPU2NCaE1fQ1AwM0M3azh0N0F1ZGZGSGR0TURJbWJULUxpTnFpcW5HNGt4VQ?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T13:24+00:00",
+   "baslik": "Here’s what happened in crypto today",
+   "aciklama": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+   "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T13:23+00:00",
+   "baslik": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+   "aciklama": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors.",
+   "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T13:23+00:00",
+   "baslik": "Three portfolio plays for investors looking beyond the AI whiplash - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOExZYnppS21UX3VzYmlJTllOTlN1eGpjVFFpYnd4NC1PdThuYmx4WkdXdWFNdFB0VlE3S2pyVGFpTjFJX0h5WUZHRHE4c19EMHRQaFpjTUdtNnJJellIanhzZHhpcTRUV0w5SEs5RVdzZTl5Znd5anJWR25wYWQ5eWdRWl9QTTJiYzlNVlVyT0RWWlJEZFlqWjhVLVdhWFNoUjhWdWZsVVNEcTBPNC1EWmZnYw?oc=5"
+  },
+  {
+   "kaynak": "Bitcoin Magazine",
+   "tarih": "2026-12-09T13:06+00:00",
+   "baslik": "Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet",
+   "aciklama": "Bitcoin Magazine Google Researchers Say Cracking a Bitcoin Key in 21 Seconds Would Take 13 Quantum Computers That Don’t Exist Yet Google Quantum AI researchers estimated that up to 13 linked quantum computers could recover a pending bitcoin transaction's key in 21 seconds - no such computers exist. This post Google Res",
+   "link": "https://bitcoinmagazine.com/news/google-researchers-estimate-13-quantum"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T13:05+00:00",
+   "baslik": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84VUYxZjVuNmFCcE1zdXZCOUI2bE1GUmpqbWROY3dzOHRyMWhhVXJrcHI0ZHZaVktqYldDMVd0Q2VKTVkxUnJQMFF1d0xpWklxR0F4aEJkVXdLZGlmU0o5V0k1X2ZIYm9RdXg5NWJKU092bTJtWE1B0gF8QVVfeXFMT0lBTnFQUUZJdHdQSENCYTJpT3JfcWFiOXh5MWVvQXMtYUVfa01mSWFkWTRJblBWeU5NbS1HX2xzYmhBZ2d4aGZuc09MUUNYOTRmTkVtVXZZVkhOaDdKY0k3eHVsOHF2SmNpTm1RVVNobHJPM2FTSktHS1VkUA?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T13:02+00:00",
+   "baslik": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+   "aciklama": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows.",
+   "link": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T13:00+00:00",
+   "baslik": "Modular Data Center Startup Giga Energy Raises $465 Million - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZS15S1pkMnNsdDNKTWhOakkwQkZYSk9pcWFhblQzQ05aUEZBRnZZaWdzYTdINjhDV0lYV3NMZ09GYUhhX3pTOFFXaTd5d1dUQ0dxNHpuMGcyMWtOdzBXaEdoNGc2VnRRV2t3cDVNVTN2bm83MUtPVmNzbE13Umx5RFJZeXBuT2dyNFZXSnFWcnl3YmprZXpKSWJLUFg3OHBLV1lrUEc4MXdMR3NCZ3c?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T12:59+00:00",
+   "baslik": "AI anxiety and housing costs push young US adults toward speculation",
+   "aciklama": "Rising barriers to homeownership and AI-driven job uncertainty may be making speculative bets more appealing to young Americans.",
+   "link": "https://cointelegraph.com/news/ai-anxiety-prediction-markets-fueling-speculation-economy-delphi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T12:55+00:00",
+   "baslik": "Bank of Canada to Hike as Inflation Fears Linger. Here’s Your Decision Guide - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU0xJblJRV1ZwTGJGN2V6eDZIWEhNODRWRS1YVU05VW9rWVFuc1FJVUcxem1tR2dPdUpmalVVOGkzdzVfM21mdy05LTIydFBCWWY4RWJjb0QtSENFRzhKRFBYNzhIY0JYNzFSNkcxM0VydHYxNWRxNUlXckdHaEl3ekI1UEtFZWcybi1MLUlidWxlUzh5VXFENHAwUjQ4bGNQNDVVaTZZbDBSc2E4bkFmZ1pkNWFmWDF5VmtyMXpibTBFZw?oc=5"
+  },
+  {
+   "kaynak": "WSJ",
+   "tarih": "2026-12-09T12:50+00:00",
+   "baslik": "Chewy Sales Grow on Strength of Core Business, New Growth Areas - WSJ",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPU2JBVEFwbG1zbHcxeWlSaFVoUGlrbV9yT2Z2aVVVRzNkODNka1BpUnF2R0VIbE1QTG9qbThxLW8xOFZXOU15Z0M1VUowWDUtUV9OYmNuLW9lM2ExalUyOHVscF9hM01UbDA4Njlsdkp5RXMtdWM2eVQycXd1TWtRdlZ3dXRCbFFXUmlMT2VVYlMxdHFIaVp2b0VzUGNfbHh5UWhmN0Q5aW1Dcnc?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T12:49+00:00",
+   "baslik": "National Australia Bank says cyberattack disrupts banking services - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeUtYLUUxajZRWmZYSlRRcHUyd0tXbXpTUEQwSFJFc2FjRVFWZUdBd1NsNmNYYVhjQWxfQ2YyT3A4d3JKNUowd2lGUHhXNTM1ODZ1ZHF0UW9QQS1jUnpzZzZJUjliV0dWd3FXNXMyREtvNTJaWi1TckV3bWIzTkdzU0lSMmt4ajk5UUVZekdMVF9GZmtjeVQ4cFBtMUdxR3JYMm9uSVlyZU1sS2hhMEVxTWJLS0pOZUlKdXJ6YVlQRFpsRXZaaXplMXpRdw?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T12:48+00:00",
+   "baslik": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTMmxTNU9hY19IcTZYX25KQ1dWcE42ZzJYT2lsbm50emtXaDlqekdZdlN4WXp6bWd1YzlHbXNPaXpPWGZYbGYtNHp1bTg2UzZxT21tdURCWF9VaFZBN2E2SEdOSVJQRHQzdjBybHlWV05YNWtnckM5ek1QdGZrRDQ?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T12:32+00:00",
+   "baslik": "Fed gets closer to critical debate over future of balance sheet - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQndadnF4Q3JYN2VnMkZYOU91R3VTbC1fMHV1enpPYlhKZ0hsZlNEd0xKWFJLYkpiWmN0WG1MRGVaM1BqdzBBcnZzMGpESzdJNnJiLWdGQnNNUTl1NGVVY0ZsTzBYSWw5UnhKd0dTRjNDNENrU0g3MXdaUVgzaXljUURaYk1QV0cwRUdjSkNEOEYwSWF1dGpOZEpkdG1Zbk9CRkdiLVBSM29icXdfSE5j?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T12:30+00:00",
+   "baslik": "Florida’s Huge Property Tax Cut Is No Help for Homeowners - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa0JvQkRfWWhHWVpPR2wtdzczcnpkcTJiMWN4aGQwMHJody01ZUZ5djJTSDhJaEJwUC1uUkJjR1kxeHVCX0JjZGltU01oUkxTYy1KUklxejdfOU41RllrN0dsX2NFOW9MX3YyRVJEOTNwbTNGaC0zblNfdllhdG9WYnNFU0lZQ3ZtNkdYVzA4aFl4TERfdzdHMXliUnBIN1hIOW1McWVoalFPX3ZkX3VzYQ?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T12:23+00:00",
+   "baslik": "Water companies to face sliding scale of public control, minister says - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWnBXLU93cVJfTktzSVRvbjc0bXBydnNOdDZvYWtSNWs0VFNBR1JabTRUX1ZFcEZtbzZqQUJZRllrR3FvTldRbUVRU2o4MV9SNnpzV2xyX3lyT1RsaDJwcTNEZWEyQWdXbmtZVFVnX0kyWjQyczAyTE9UOGxnVzI0YVB5SG8?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T12:21+00:00",
+   "baslik": "Options traders see historic earnings move for this Nvidia-linked giant - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmZ4anBsV2ZJemF4QmNydHNPZ0FyNWQwTHFXa0EybUI3bXBGcGtwMVpKOFBmVHFRREd4ajZMbmhUU29YYmp2VHJwVTJaQTlXVDdCWGJ2N1pDc1NyWUpUSE1oSjlkZ3ZDd0Z1b3UxbVVxbURMaGxlR0JHZW5FaFpQdEtadzhYeTY2NWtnN2tCLURLWW10YUhFWWJkUWxVd3VjSjVVYXBYc3FmU2050gGyAUFVX3lxTE9MV1lZMVpVUzRJRDZNdjExQnFmRUZ6VUtDUWZvUlBieGNMNkNvdVZTWXpCZS15ZnJ5R0FOaHV1c1RuVDRyNjRrTzZPcHo2Nnd1VlZlRTIzU1UtamtGc0g5SXdNcS1tU2VrZFZGWUdUbmVIaHdGNk5hWHV0YmZsUDRaaTNRaUU1NzM1Y2dJcmYwbUltZ0szQ2lldi1LVkhBTW9sMUxJQjhWUXBhSjRtV1pGa2c?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T12:15+00:00",
+   "baslik": "India's IOC buys Basra Heavy crude for December-January delivery, sources say - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUzhua1V5V2l3SzYzaDIwbUxiNzBKY3Z0b0xYSE5jZktOR2oxQXdZb0ZFNWRLU1NxM2lOVURUQXdaWnpXamZHZXBZcERiZmFFbFFnblhHNEJzWUtlVlR3S1VBX2xIVWwzZU56eXVQd2FCS0pRVnk5QW0tRTRfYXMxaEw5a1VwOURFVjBENS13NFY5QkV0NHc3MG5PcHAyQmo3YkdqX2VBVmc2ZFc0QVJnWG13alphclQ3Mk9lMmpILUU?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T12:11+00:00",
+   "baslik": "Fed's 'peak hawkishness' faces Trump's disapproval - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ocHFvMUFTeGp0SmNnUGNEQ251V2hicUZkaU9sRDJ2V3BHM3Vjd0gxeEtLbm9LN1FKZmNUZno0eTM5MVpVRk5EcWM4ektxNEFmNlhFQzhGNDVNcFJyTktCNldWSUEwa25VeVdfM0xqeTBiSmZQ0gF6QVVfeXFMTmltTFMzYjBLSGVVeTdEaDNrZ0dXWW1mMUcwZHNid2xzdnI1OTlxdDAxVElsQWVkYUdJTENMSUNiVVR1U0YtbGRRb0pBRkhUSzFaMWxGYU9McDdIeG1MM2czQWJIRWg3emZiMGFKaDZyRTZUY2JoVlROOHc?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T12:08+00:00",
+   "baslik": "Ukraine plans to produce several times more long-range drones in 2027 - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMVZUYW1yLWVzSUNwQVhvM1hMM3pWNVdGbFk0eGRfZGRqbzB6OUNWOEU2X05NTWpJVjhoTWx2LWFtckMwNFloU3FwY1NiTFR3NGlFZ2VVTUJaMS13YzZYUEliV3N3OVJzdGlyeUcwcVY3ODJVV211VkpWOTRrVTVLNC1kMnNiaVZOVENMZkVSYUYxUnRqQ2p3N29sQWloQno2bFN1NWdKVG1tUVVDa3JzTjAwMURyMUhwNnQxV1RPcTlIaXdx?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T12:06+00:00",
+   "baslik": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+   "aciklama": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard.",
+   "link": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T12:04+00:00",
+   "baslik": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5"
+  },
+  {
+   "kaynak": "WSJ",
+   "tarih": "2026-12-09T12:03+00:00",
+   "baslik": "Oracle’s CEO on Its Big AI Bet: ‘The Industry’s in a Bit of an Arms Race’ - WSJ",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa05aUFZ0OVJsQWUwWjByd2RDOGozYnRheDJ6bUJpNURBSkRreDFSbmg0ejhNMW9aa0hiOGtfTVI4clB3aWVrb09sU3UzSTRVTy1qR1ZybTBGbHFPU2VOcUFIZ0FxT3E5eTNPNFVSdzI2WHZIdXhONEFiajVCWWo5SlhVeGpiMnVxZDNuRU5UVkU2QnFFaXFSSTBWUURFY1JXcXpBMDhGLVlXTUZQZXc?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T12:01+00:00",
+   "baslik": "US makers of THC-infused hemp drinks fight and suffer as federal ban looms - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObWI4VTYxUVNmbFJPaGM1aHJKQzBOTjI3LVp0dnlIUzRGbTRmRG5iXzhMVU9CV2ZzdVFwenVfNkFlWC1IWG9Wd2FfeFdaVDNFY1c1bDFRNmJDYVA4ajBKS1JEMUpnUmpqejdlM0lJQzlkZzBGUV9SalpEZkJ0TFpyN05SWmV5RlJKSTdsZ2JlSmxkcFk1MFAzSnE5V2ladDg1T3l5U2JGSzQwcEJRYndQMldkcHpTMHNtYmhFWEhpYmxXZHM?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T12:00+00:00",
+   "baslik": "Anthropic to stop users from developing new or improved code-breaking methods - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUVRid2VBRzhHSnVMcWh0NmhmVGdVa2UxNFJGbHpHYUdQVlJDRllsdmVtNmhBMEFQVG1IMnRma0dSX1NiUGQxR2V0OVIyR3hyWE5VMXJqLU15MHJkQUg0OWNBMmx1NTRvU2RCdlJSMjFuZ0E2RG82V19SdmxvM2pIMjlMV1hHQmg2ZHZFUE5GWWNCVDZ2WWIzVlU4M3B4ei01WS1UZmxuczd3eElUZV8yREVqaEJlQlpXUTBMdHNlOVlBQQ?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T12:00+00:00",
+   "baslik": "Weekly mortgage demand stalls ahead of Fed interest rate decision - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTk1LNXFJdnQ1TWxYcGNFTVVvUmJHWGJ5TjF6dWQ3eDF6Ymx2YUtCWHJuQS1fc19TSVlFODc4eXVKT2NOcFZ0M3FYNkRaRXRHOEtMTFVtdmNhNC04S0FGZ1g3cVNsMHRDS0I5Q2xKRUlabzRZNkp6ZjRsd1BucVlxcHFUM2RQZ04wM1B3aUdjTG9WcVgwckZBcUo4azNabXY2QU8wVNIBqgFBVV95cUxOaXZwbXJFUXQ3eS1NYWlGdElXRDNQdkNGb1J0TlRzZ3FlUS1WbFRZSU04SWNPREh3aUpBZWZvT1ZTOFo0TDJsZlNtbzVnRnhZS29sbzBONGMtVUVYenEzVkktZjZ0c1luLU1WWTFKaElRWHhlTmRLOC0yQ0p5dEx3NUpTNEJBUHFPWGdJVmZqNFdiNVd1aU9yeWc3NVB2bFU5M0tuZmY3cXdDQQ?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T11:34+00:00",
+   "baslik": "Israel’s Gadi Eisenkot strikes vital coalition deal - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNkcyV0FnYmQ5V3ltWHRUWlJxZ3hTLXlXelBTb1ZoQ2R2VjkxQXRBdW5xazhLblUyRXNNUzFNOGo3QmtsQ1U5RE1tVkQyR1VINFAyYnd2V1pESklHQmd4MjQyY01JMGVlYTN0V19IbmJvOWF4OF92YUJoM0xzMmhPSk5WcEE?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T11:30+00:00",
+   "baslik": "The $2 Million Fire Truck Sparks an Antitrust Fight - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb2lfemVNSXpTN2Jvcm1aemljakFqRlJGeXBsWVdIVGV2NVJ2X1Q4eWN2VmllbWRZSVhGOUdxTUVtenZoZzNfbTFWclRpcWpuUkwwTzNUQUJLcGhWbEpTSElqdHhWb21LYkZPNkd0dnp6b1FGTjlaTWpTaG5KVmtMNWtvcFUwUkVTdU8zeHY0ZnFTUjdnbFRaeEhwc0FpU2lOX2hKMU5oZHU?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T11:22+00:00",
+   "baslik": "PODCAST: The Fed's Next Move - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTlRVWEREc0ZhMklTWW1QaWFXc0l2eVQwc0dENTlGQTJaNHB0M2ZfMHNSRVY5SldOZkM0ZzBBOTZwQVVvX29hQVh0WlMyRmVRM05zXzBwd2pjRkRCTG9DOGFrUkw5Rm9LTjM2Ukd6aWhzYjdPaUxGX3pNNWRhSnZ4azA2OHA3Zw?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T11:22+00:00",
+   "baslik": "Iran holds public holiday to conserve fuel - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TaDVBZG03TXZaVkZ5LXRsTVY2M1FRSG05WnRLM081REpEekFNWHF4SDBCcFNHYm9IU3FQSmhSMlk1OF9ZUUU4Yk9fREdGZ0Z6cTZmSmR4NG9EdEJROFlhV0xKUlFvZkpjMmpEZERzbTE?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T11:15+00:00",
+   "baslik": "Quality issues hurt US demand for Venezuelan oil amid competition, narrow margins - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFB2ZHlQSEtKQ1NKYXRZXzFWeVkwNmJQSWdHMW9wYzBPNnNMbWhTUEh3TzZQbkI3SlVmVXpkNWVXNlVaaG1nbkFOcE5tZ3lBekptUXVUWnY1NGtzeGlMODF6ekJsS2xBTzJxSVowSXVHYVZwZ0xwSGVjcEpKQkw2MTZIMDQ2Y2VtcWthR3lwaDgtTXdCTFUtNEg2TjR2Q2pqd0N3cUQ3RmFpam1GUGFhS3ZrNERtSm1sOE9MOTFpRm5ZTEQ2bzM0?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T11:12+00:00",
+   "baslik": "Egypt signs $1.4 billion in Suez zone deals, led by Chinese tyre projects - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdFByWDRRS2RIemFpWHRwVDJrclNTZU9lQXFKMHEyTGJQd2FzYnh5akhFaDctUEx5MlpQRGNBTlp5eGVhVlFXOXhjc251N0FEMVFpb2hsQi14WndvaUFBcnFEc1pmVnA4alJUbzA2allvYUhCako0Rk5jbnY0TGpnRk9Fdi1ibTVGeVR1OThvYUw0SnI2OVVDbzV0bzhPNTlsdzFKT1lkdWV1ODFXNnJjd3N2RGdtMDQ?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T11:11+00:00",
+   "baslik": "Bank of Canada widely expected to lift rates to 2.75% - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXQ2UFU4a3VncG5tUTZ5cm9Fa21XQWY1MVpwRnJTZDBCWS1udWhBNHRMak1kQnFibVhtODV6WFJfMGRISThscEVYN2d2eGJIbi1WcFAtWUZYNWoxS05wbzJla2Y5RTNJX25MaDZNNEdmaHRheURBODB4QUMxZGwySHlneVZYVjBwMUUzaXl4M1ZxUW9zTC1yZA?oc=5"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T11:08+00:00",
+   "baslik": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xM25Da25kNFZ5UzdvckxRM1F1SkxaY0ZyNFViQTg0VFIxZ0FfSUJyX3RIOVZPckhvOGRTb0s1VldFNV81aGp6Y01sV0s4RU5neHA2U3FPOF9NaDVhcmlfbEdCNnRDVFgydDg5RkloM3hfMHozUHZxZi1KN3EzQQ?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T11:05+00:00",
+   "baslik": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+   "aciklama": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years.",
+   "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T11:01+00:00",
+   "baslik": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+   "aciklama": "Broadridge tokenized its own common stock in an employee pilot that preserves shareholder rights, including onchain voting.",
+   "link": "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T10:53+00:00",
+   "baslik": "FirstFT: Crypto rout sinks Trump media group’s $2.5bn bitcoin bet - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaldPNDhDMW1Oa0tTQlE2SFJqWm1mdTlXYjBGYm5wWmtka0FQLTJQUnlEMFU0eWZMVGNYVUdRSEY3OXRPYlIzS2pwdjVpWGtUb2tma2pBWWhlRzBWbzU1aWc1ZHdjc0E5QktIU0ppb3ZnN2lHLXZjT0d6cHg0XzMtZnJXTUQ?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T10:53+00:00",
+   "baslik": "Christine Lagarde says digital euro will be ‘much better’ than stablecoins - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVGJpS0MxU1RwM1ZmUkxSM3kwdnU3dVpweUxtZXAyWF9WaUZoVm1UZWsxZVdJaERZRmppaTc1eWNDNnIxS2pqT3N4eERzOThKcVg2SnZ3d0l0TUZUN0pIZmJZZWlHZ0RSUVVFTi04QW55TDctMmZwcVhTSmZuRkdDSWpjWFk?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T10:51+00:00",
+   "baslik": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+   "aciklama": "Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragged its native HYPE token down nearly 10% over seven days.",
+   "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "The Block",
+   "tarih": "2026-12-09T10:45+00:00",
+   "baslik": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+   "aciklama": "The Senate version of the bill includes markets tied to sports, military actions, and elections in its prediction market definition.",
+   "link": "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T10:39+00:00",
+   "baslik": "Pepco readies e-commerce launch, plans 150 new stores in Western Europe in 2027 - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNLUVMMlAyeTFOaFNuR0tmbU9zVTdEVWtGRXBxLW1aUlFrRGY2Z2FaYXV2VjdORWQxZVlWanpuWjhpS0ViOGVoaUtkbjlGWEVINklhYzRSaC1La3lhUHlVbkJORnRiazR1RlFhdVVocmJPMkdSV1hiMF95WjdhUVRZaXZqZERrSFZYdUVkYUtWMlpUWHhiSFF5Y1ZQb1RHeWx3ZnpyMW41V3JwbTJwUk9NMEdYamdfRGlWcFF2azg5SWRTd3ZaLTlvdzAwZjBEZ3V5c1E?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T10:35+00:00",
+   "baslik": "Namibia holds rates as it allows October hike time to work through economy - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUnZqS3BpdURNTFNaYmU5eERqQVhJSzRKMUpDNDg3ODdwTEh4aVpOajJ2dVg0enBEVVJGNFBrbHptWTZqZjVvbWhRVzZLalA0VXctMFFyS3FaWV8xYmxJMjRDWDhNc3Q3bm1GREpuUXVxYlluSzRwUXdqU0l2R3Nhajh1WHVDcWVfb2p0dE84ZVdCUmhlcUJUUnN2M1RHNG93ZXowTHhISUQxZmRZMjkxWWtwUkRVcC1Z?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T10:27+00:00",
+   "baslik": "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5"
+  },
+  {
+   "kaynak": "Financial Times",
+   "tarih": "2026-12-09T10:14+00:00",
+   "baslik": "Hong Kong passes ‘game-changing’ tax cuts for asset managers - Financial Times",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2N2YUd4M1NyODdrUFNCai1ySkZCaE9KU1ZWNDRWM3hZNThGYXVrRGtSV1VNOGh2SE1jMzhyUG1mWEpDZjZzejZqMEtibmxZVTRGMmNjXzJLZkE0dGY1Q2kwRWF4NmRJSzR4N1lScGs5MG9yaGZaeGJ4VElPSnRMUm9uaWc?oc=5"
+  },
+  {
+   "kaynak": "Reuters",
+   "tarih": "2026-12-09T10:07+00:00",
+   "baslik": "Rupee ends flat, forward premiums slip with focus turning to Fed decision - Reuters",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQng4UHphTzBiWHdxRlpUQ3dWdTZ3V2VHUW9peHJOUWZTUWZaU29JQ0d5NWJEQk5XS0VEY19pd1FjTUxmOURHdVowTmQxVGZXRklIb3RFejJZTVktR3liSVpSWlQ5M3lvWnlPWFdhQkpaSHdVWHVfVlRZUWVjelN5ZmJNWnNYdnJ3RHZiQ0pfTzFFcDJTZjRWOGZjQzJJMHRWUU1OVjNRcnlCUkRydm5Vd0FvQ1NSMGM?oc=5"
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "tarih": "2026-12-09T10:01+00:00",
+   "baslik": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+   "aciklama": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
+   "link": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "kaynak": "Bloomberg",
+   "tarih": "2026-12-09T10:00+00:00",
+   "baslik": "Agentic Trading Is Booming. Where Are the Regulators? - Bloomberg",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa0lyb3NsMU9OMHc2VFJscDYzLXltZzZCd1J1WmczRXctRHpSYTg5RzUyd3ZHRXYyeGFaSjBpZE13clVDSl9WZEMySDQ0S21lVlNXVy14bnVDTEh3SWpoOXg2dFR2UGtDcGJqMDNrY1BYcW50Wkp4UlNsdHRyekJZWnhad1Q4V1B0aURaVEZfV2pmWXU5dkNZZVNCRndPSTFEVE9RcEQ1dFpPcW1qcVVjdGV0OFo0QVAyTXA0N2hUY1U?oc=5"
+  },
+  {
+   "kaynak": "Bloomberg.com",
+   "tarih": "2026-12-09T10:00+00:00",
+   "baslik": "Agentic Trading Is Booming. Where Are the Regulators? - Bloomberg.com",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNa0lyb3NsMU9OMHc2VFJscDYzLXltZzZCd1J1WmczRXctRHpSYTg5RzUyd3ZHRXYyeGFaSjBpZE13clVDSl9WZEMySDQ0S21lVlNXVy14bnVDTEh3SWpoOXg2dFR2UGtDcGJqMDNrY1BYcW50Wkp4UlNsdHRyekJZWnhad1Q4V1B0aURaVEZfV2pmWXU5dkNZZVNCRndPSTFEVE9RcEQ1dFpPcW1qcVVjdGV0OFo0QVAyTXA0N2hUY1U?oc=5"
+  },
+  {
+   "kaynak": "Decrypt",
+   "tarih": "2026-12-09T09:49+00:00",
+   "baslik": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+   "aciklama": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025.",
+   "link": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
+  },
+  {
+   "kaynak": "CNBC",
+   "tarih": "2026-12-09T09:48+00:00",
+   "baslik": "10-year Treasury yield falls as investors bet more hikes from the Fed will knock out inflation - CNBC",
+   "aciklama": "",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fbTRwMFNJLS1nTTNFYndmR0h4eF9PVC1hN0ZjUkR4T2FibUVnYWg0TUF2MUgxVFVLSzZDcmJmZnB2emdtTVRKOGZrT00tOTVKYWszMHB6bFpNNTY3RGRxLTAtRnpwSmlxSW5TSG1PQdIBdEFVX3lxTE9CMDFPZVIweURvTWpRSXBwZ0V0NkRYdnZGeG1SMFh5Wl92NUFHSXphcTg0VXB4MDlwSnBhLWRwZ2tENkhHa2RZLVh2RGcwSU9kdk5fNnJYNVFVRUFvN25wbVNyRjNqOVcyQTFsVzQ4TXRkbHo0?oc=5"
   }
  ]
 }
